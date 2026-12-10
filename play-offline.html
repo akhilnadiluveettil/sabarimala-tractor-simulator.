@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>Sabarimala Tractor Simulator</title><style>*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden;background:#17291f;font-family:system-ui,Segoe UI,sans-serif;color:#fff;touch-action:none}button{font:inherit;cursor:pointer;color:inherit;touch-action:none;user-select:none;-webkit-user-select:none;border:1px solid #ffffff36;background:#172b24d9;border-radius:10px;padding:10px 15px;font-weight:700}button:active,button.active{background:#bb8238;color:#101a12}canvas{display:block;width:100%;height:100%;touch-action:none}.screen{position:fixed;inset:0}.hud{position:absolute;inset:0;pointer-events:none}.hud button,.hud select{pointer-events:auto}.top{position:absolute;top:max(12px,env(safe-area-inset-top));left:12px;right:12px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.panel{background:#14251ce0;border:1px solid #ffffff28;border-radius:13px;padding:10px 14px;box-shadow:0 6px 20px #0002}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#d9b475;text-transform:uppercase}.speed{font-size:37px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}.small{font-size:12px;color:#d2dcd0}.progress{height:5px;background:#ffffff25;border-radius:10px;margin-top:7px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:#e9b65e}.actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:220px}.controls{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));left:14px;right:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.controlset{display:flex;gap:10px}.pedal{min-width:68px;height:78px;background:#15271fba;border:2px solid #ffffff55;font-size:21px}.pedal.gas{background:#315b39df}.pedal.brake{background:#793c32db}.pedal small{display:block;font-size:10px;letter-spacing:1px}.hint{position:absolute;bottom:110px;left:50%;transform:translateX(-50%);font-size:12px;background:#13231dbd;border-radius:8px;padding:7px 12px;white-space:nowrap}.overlay{position:absolute;inset:0;display:flex;align-items:center;padding:clamp(20px,6vw,85px);background:linear-gradient(90deg,#0c1b15f0,#0c1b1580 60%,#0c1b1520);overflow:auto}.overlay[hidden]{display:none}.menu{max-width:510px}.menu h1{font-size:clamp(35px,7vw,76px);line-height:.94;margin:12px 0 16px;letter-spacing:-.055em}.menu h1 span{display:block;color:#e8b86e}.menu p{color:#dce4da;line-height:1.55;max-width:430px}.primary{background:#e4b365;color:#132018;padding:14px 23px;border:none;margin:7px 5px 7px 0}.menu .small{margin-top:15px}.gear{background:#172b24;color:white;border:1px solid #ffffff55;border-radius:8px;padding:8px;font-size:15px}.notice{position:absolute;top:115px;left:50%;transform:translateX(-50%);background:#815426eb;padding:8px 14px;border-radius:8px;font-size:13px;white-space:nowrap}.notice:empty{display:none}@media(max-width:600px){.top{left:6px;right:6px;gap:5px}.panel{padding:8px}.speed{font-size:29px}.actions{max-width:140px}.actions button{padding:7px;font-size:12px}.pedal{min-width:57px;height:65px;padding:5px}.controls{left:8px;right:8px}.controlset{gap:5px}.hint{bottom:93px;font-size:10px}.overlay{padding:20px}.menu h1{font-size:clamp(34px,9vw,60px)}.eyebrow{letter-spacing:1px}}@media(max-height:460px){.overlay{padding:15px 5vw}.menu h1{font-size:42px;margin:5px 0}.menu p{font-size:13px;margin:6px 0}.pedal{height:58px}.hint{bottom:83px}.notice{top:83px}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>Sabarimala Tractor Simulator V2.1</title><style>*{box-sizing:border-box}html,body,#root{margin:0;width:100%;height:100%;overflow:hidden;background:#17291f;font-family:system-ui,Segoe UI,sans-serif;color:#fff;touch-action:none}button{font:inherit;cursor:pointer;color:inherit;touch-action:none;user-select:none;-webkit-user-select:none;border:1px solid #ffffff36;background:#172b24d9;border-radius:10px;padding:10px 15px;font-weight:700}button:active,button.active{background:#bb8238;color:#101a12}canvas{display:block;width:100%;height:100%;touch-action:none}.screen{position:fixed;inset:0}.hud{position:absolute;inset:0;pointer-events:none}.hud button,.hud select{pointer-events:auto}.top{position:absolute;top:max(12px,env(safe-area-inset-top));left:12px;right:12px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.panel{background:#14251ce0;border:1px solid #ffffff28;border-radius:13px;padding:10px 14px;box-shadow:0 6px 20px #0002}.eyebrow{font-size:10px;font-weight:800;letter-spacing:2px;color:#d9b475;text-transform:uppercase}.speed{font-size:37px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}.small{font-size:12px;color:#d2dcd0}.progress{height:5px;background:#ffffff25;border-radius:10px;margin-top:7px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:#e9b65e}.actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:220px}.controls{position:absolute;bottom:max(16px,env(safe-area-inset-bottom));left:14px;right:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.controlset{display:flex;gap:10px}.pedal{min-width:68px;height:78px;background:#15271fba;border:2px solid #ffffff55;font-size:21px}.pedal.gas{background:#315b39df}.pedal.brake{background:#793c32db}.pedal small{display:block;font-size:10px;letter-spacing:1px}.hint{position:absolute;bottom:110px;left:50%;transform:translateX(-50%);font-size:12px;background:#13231dbd;border-radius:8px;padding:7px 12px;white-space:nowrap}.overlay{position:absolute;inset:0;display:flex;align-items:center;padding:clamp(20px,6vw,85px);background:linear-gradient(90deg,#0c1b15f0,#0c1b1580 60%,#0c1b1520);overflow:auto}.overlay[hidden]{display:none}.menu{max-width:510px}.menu h1{font-size:clamp(35px,7vw,76px);line-height:.94;margin:12px 0 16px;letter-spacing:-.055em}.menu h1 span{display:block;color:#e8b86e}.menu p{color:#dce4da;line-height:1.55;max-width:430px}.primary{background:#e4b365;color:#132018;padding:14px 23px;border:none;margin:7px 5px 7px 0}.menu .small{margin-top:15px}.gear{background:#172b24;color:white;border:1px solid #ffffff55;border-radius:8px;padding:8px;font-size:15px}.notice{position:absolute;top:115px;left:50%;transform:translateX(-50%);background:#815426eb;padding:8px 14px;border-radius:8px;font-size:13px;white-space:nowrap}.notice:empty{display:none}@media(max-width:600px){.top{left:6px;right:6px;gap:5px}.panel{padding:8px}.speed{font-size:29px}.actions{max-width:140px}.actions button{padding:7px;font-size:12px}.pedal{min-width:57px;height:65px;padding:5px}.controls{left:8px;right:8px}.controlset{gap:5px}.hint{bottom:93px;font-size:10px}.overlay{padding:20px}.menu h1{font-size:clamp(34px,9vw,60px)}.eyebrow{letter-spacing:1px}}@media(max-height:460px){.overlay{padding:15px 5vw}.menu h1{font-size:42px;margin:5px 0}.menu p{font-size:13px;margin:6px 0}.pedal{height:58px}.hint{bottom:83px}.notice{top:83px}}
 
 .telemetry{min-width:145px}.telemetry .small{font-size:11px}@media(max-width:600px) and (orientation:portrait){.top{flex-wrap:wrap}.telemetry{order:3}.notice{top:200px}.telemetry .small{font-size:10px}}
 
@@ -26,10 +26,11 @@
 .top{top:6px;left:6px;right:6px;display:grid;grid-template-columns:auto 1fr auto auto;gap:4px;align-items:start}.top .panel{padding:4px 7px;min-width:0;border-radius:8px}.top .eyebrow{font-size:8px;letter-spacing:.3px}.speed{font-size:25px}.top .small,.weather-label{font-size:10px}.top .telemetry{order:0}.top #grade,.top #stability,.top #rpm,.top #weatherLabel,.top .panel:nth-child(2) .small:not(.area){display:none}.top .area{margin:0;max-width:110px}.top .actions{max-width:none;display:flex;flex-wrap:nowrap;gap:3px}.actions button{padding:5px 8px;min-height:36px;font-size:12px}#moreActions{display:block}.extra-actions{display:none}.actions.expanded .extra-actions{display:grid;position:absolute;right:0;top:66px;grid-template-columns:repeat(2,auto);gap:5px;background:#14251cef;padding:7px;border-radius:8px;pointer-events:auto}.controls{bottom:max(6px,env(safe-area-inset-bottom));left:6px;right:6px}.pedal{min-width:48px;height:52px;font-size:18px;padding:4px}.shift-dock{left:50%;right:auto;transform:translateX(-50%);bottom:max(6px,env(safe-area-inset-bottom));width:132px;padding:3px}.shift-top{display:none}.shift-row{gap:3px;margin:2px 0}.shift-row button,.shift-row strong{min-height:30px;font-size:16px}.shift-status{min-height:0;font-size:9px}.shift-status:not(.blocked){display:none}.mission-actions{bottom:88px}.mission-actions button{padding:6px 10px;font-size:12px}.notice{top:70px;font-size:11px;padding:4px 7px;max-width:65%}.pa-caption{top:105px;font-size:11px;padding:4px 7px;width:60%}#roomBadge{top:55px;right:6px;font-size:9px;padding:3px 5px;max-width:40%}.hint{display:none}
 }
 @media(max-width:500px) and (orientation:portrait){.top{grid-template-columns:1fr 1fr 1fr}.top .actions{grid-column:1/-1;justify-content:flex-end}.actions.expanded .extra-actions{top:105px}.notice{top:145px}.pa-caption{top:180px}#roomBadge{top:100px;right:auto;left:6px;max-width:48%}.shift-dock{bottom:68px}.mission-actions{bottom:155px}}
-</style></head><body><main class="screen"><canvas id="game"></canvas><canvas id="vehicleLabels" aria-hidden="true"></canvas><div class="rain-layer" id="rain" hidden></div><div class="hud"><div class="top"><div class="panel"><div class="eyebrow">Mountain transport</div><div><span id="speed" class="speed">0</span> <span class="small">km/h</span></div><div class="gear-readout">GEAR <strong id="gear">1</strong></div><div class="small" id="rpm">750 RPM</div><div class="weather-label" id="weatherLabel"></div></div><div class="panel"><div class="eyebrow">Destination</div><div class="small area" id="area">Pamba loading yard</div><div id="dist">—</div><div class="small">Distance remaining</div><div class="progress"><i id="bar"></i></div></div><div class="panel telemetry"><div class="eyebrow">Cargo / trailer</div><div id="cargo">Empty trailer</div><div class="small" id="fuel">18 L fuel</div><div class="small" id="grade">Grade 0% · Hitch 0°</div><div class="small" id="stability">Stability 100%</div></div><div class="actions"><button id="moreActions" aria-expanded="false">⋯</button><div class="extra-actions"><button id="cam">Chase</button><button id="recover">Recover</button><button id="horn">Horn</button><button id="musicToggle" aria-pressed="true">Music</button><button id="lights" aria-pressed="false">Lights</button><button id="handbrake" aria-pressed="false" aria-label="Toggle parking brake">P · OFF</button></div><button id="pause">Ⅱ</button></div></div><div id="roomBadge" hidden></div><div id="notice" class="notice"></div><div id="paCaption" class="pa-caption" lang="ml" hidden></div><div class="mission-actions"><button id="missionAction" class="primary">Attach the trailer</button><button id="detach" hidden>Detach</button><button id="fuelFill" hidden>Fill diesel</button></div><div class="hint">WASD / arrows · Space handbrake · E mission · C camera · R / N / 1–5 · Q/Z shift</div><div class="shift-dock" aria-label="Transmission"><div class="shift-top"><span>TRANSMISSION</span><span id="shiftMode">FORWARD</span></div><div class="shift-row"><button data-shift="-1" aria-label="Reverse">R</button><button data-shift="0" aria-label="Neutral">N</button><button data-shift="1" aria-label="Forward first gear">F</button></div><div class="shift-row"><button data-shift="down" aria-label="Downshift">−</button><strong id="shiftCurrent">1</strong><button data-shift="up" aria-label="Upshift">+</button></div><div id="shiftStatus" role="status" class="shift-status">Tap + / − to shift</div></div><div class="controls"><div class="controlset"><button class="pedal" data-hold="left">◀<small>LEFT</small></button><button class="pedal" data-hold="right">▶<small>RIGHT</small></button></div><div class="controlset"><button class="pedal brake" data-hold="brake">▮▮<small>BRAKE</small></button><button class="pedal gas" data-hold="gas">▲<small>ACCEL</small></button></div></div></div><section id="overlay" class="overlay"><div class="menu"><div class="eyebrow">Kerala · Western Ghats / 1.9</div><div data-page="home"><h1>SABARIMALA <span>TRACTOR SIMULATOR</span></h1><p>A Kerala mountain goods transport experience.</p><label class="small" for="cargoChoice">Mission cargo</label> <select id="cargoChoice" class="gear"><option value="supplies">Supply boxes · 1,200 kg</option><option value="food">Food packages · 850 kg</option><option value="materials">Construction materials · 1,600 kg</option><option value="return">Return to Pamba · empty crates · 150 kg</option><option value="shop0">Tea shop supplies · 600 kg</option><option value="shop1">Water stall supplies · 900 kg</option><option value="shop2">Annadanam supplies · 1,000 kg</option><option value="shop3">General store supplies · 750 kg</option></select><div class="menu-grid"><button class="primary" id="start">Start journey</button><button id="continue">Continue journey</button><button data-nav="online">Online multiplayer</button><button data-nav="garage">Vehicle garage</button><button data-nav="settings">Settings</button><button data-nav="controls">Controls</button><button data-nav="about">About</button></div></div><div data-page="online" hidden><h2>Online multiplayer</h2><p>Host a private convoy or join a friend. Up to 8 drivers. Your cargo journey starts automatically after connecting. Pause and open Online multiplayer to copy your invite.</p><div class="room-grid"><label>Driver name<input id="driverName" maxlength="28" placeholder="Your name" value="Driver"></label><label>Tractor name<select id="tractorName"></select></label><label>Room code<input id="roomCode" maxlength="6" placeholder="ABC123" autocomplete="off" autocapitalize="characters"></label><button id="joinRoom">Join room</button><button class="primary" id="createRoom">Create room</button><button id="copyRoom" disabled>Copy invite link</button><button id="leaveRoom" disabled>Leave room</button></div><p id="roomStatus" role="status">Connect through the room server for multiplayer.</p><input id="inviteLink" readonly hidden aria-label="Shareable invite link"><button data-nav="home">Back to main menu</button></div><div data-page="garage" hidden><h2>Vehicle garage</h2><p>Red goods tractor · steel-sided articulated trailer. One vehicle available. Simulation mass: 2,200 kg tractor, 850 kg trailer. Not manufacturer specifications.</p><button data-nav="home">Back</button></div><div data-page="settings" hidden><h2>Settings</h2><div class="settings-grid" id="settingsGrid"></div><div class="settings-grid"><label>Malayalam loudspeakers<input id="paEnabled" type="checkbox" checked></label><label>Show announcement banner<input id="showPA" type="checkbox" checked></label><label>Announcement volume<input id="paVolume" type="range" min="0" max="1" step=".05" value=".65"></label><label>Choose your music (MP3 / WAV)<input id="musicFile" type="file" accept="audio/*,.mp3,.wav,.ogg,.m4a"></label><label>Music volume<input id="musicVolume" type="range" min="0" max="1" step=".05" value=".40"></label></div><p class="small" id="musicName">Ganapathi Nadayil Thengayudachu (default)</p><p class="small">Pooja times are fictional in-game examples. Music stays on your device.</p><button id="fullscreen">Toggle fullscreen</button><p id="fsStatus"></p><button data-nav="home">Back</button></div><div data-page="controls" hidden><h2>Controls</h2><p>WASD / arrow keys drive. Press Space or tap P once to engage the parking brake; press again to release. E performs the mission action. C changes camera; H horn; L headlights; R/N/1–5 select gear; Q upshifts, Z downshifts. On mobile tap R, N or F (first gear), then +/− to shift. Stop before changing direction. P pauses. Hold the touch pedals to drive.</p><button data-nav="home">Back</button></div><div data-page="about" hidden><h2>About</h2><p>Original fictional Sabarimala-inspired mountain route. Version 1.9 · Reference diesel audio. Rough-road, fuel-stop and safety update. Free, offline, original procedural models. Engine loop derived from a supplied recording; confirm rights before public distribution.</p><button data-nav="home">Back</button></div><div data-page="result" hidden><h1>CARGO <span>DELIVERED</span></h1><p id="resultText"></p><button class="primary" id="returnCargo" hidden>Load return cargo</button><button id="resultFuel" hidden>Fill diesel at Pamba</button><button id="again">Main menu</button></div><div class="small" role="status" id="loading">Preparing forest route…</div><div class="small" id="saveStatus"></div></div></section></main><script>// Shared environment and settings, used by the React and offline editions.
+#voicePanel{position:absolute;top:calc(50% - 35px);left:8px;pointer-events:auto;display:flex;gap:3px;flex-wrap:wrap;max-width:230px;z-index:4}#voicePanel[hidden],#voiceDetails[hidden],#voiceTalk[hidden]{display:none}#voicePanel button{font-size:11px;padding:6px;min-height:34px}#voiceDetails{background:#13241df5;padding:8px;border-radius:8px;width:210px;max-height:38vh;overflow:auto;font-size:12px}#voiceDetails label{display:block;margin:5px 0}#voiceMic[aria-pressed=true]{background:#28754b} </style><meta name="theme-color" content="#17291f"></head><body><main class="screen"><canvas id="game"></canvas><canvas id="vehicleLabels" aria-hidden="true"></canvas><div class="rain-layer" id="rain" hidden></div><div class="hud"><div id="voicePanel" hidden><button id="voiceMic" aria-pressed="false">Mic OFF</button><button id="voiceSpeaker">Sound ON</button><button id="voiceMore" aria-label="Voice settings">⋯</button><button id="voiceTalk" hidden>Hold to talk</button><div id="voiceDetails" hidden><label>Voice range <select id="voiceMode"><option value="room">Room</option><option value="nearby">Nearby</option></select></label><label><input type="checkbox" id="voicePTT"> Push to talk (V)</label><label>Voice volume <input id="voiceVolume" type="range" min="0" max="1" step=".05" value="1"></label><div id="voicePlayers"></div><div id="voiceStatus" role="status"></div></div></div><div class="top"><div class="panel"><div class="eyebrow">Mountain transport</div><div><span id="speed" class="speed">0</span> <span class="small">km/h</span></div><div class="gear-readout">GEAR <strong id="gear">1</strong></div><div class="small" id="rpm">750 RPM</div><div class="weather-label" id="weatherLabel"></div></div><div class="panel"><div class="eyebrow">Destination</div><div class="small area" id="area">Pamba loading yard</div><div id="dist">—</div><div class="small">Distance remaining</div><div class="progress"><i id="bar"></i></div></div><div class="panel telemetry"><div class="eyebrow">Cargo / trailer</div><div id="cargo">Empty trailer</div><div class="small" id="fuel">18 L fuel</div><div class="small" id="grade">Grade 0% · Hitch 0°</div><div class="small" id="stability">Stability 100%</div></div><div class="actions"><button id="moreActions" aria-expanded="false">⋯</button><div class="extra-actions"><button id="cam">Chase</button><button id="recover">Recover</button><button id="horn">Horn</button><button id="musicToggle" aria-pressed="true">Music</button><button id="lights" aria-pressed="false">Lights</button><button id="handbrake" aria-pressed="false" aria-label="Toggle parking brake">P · OFF</button></div><button id="pause">Ⅱ</button></div></div><div id="roomBadge" hidden></div><div id="notice" class="notice"></div><div id="paCaption" class="pa-caption" lang="ml" hidden></div><div class="mission-actions"><button id="missionAction" class="primary">Attach the trailer</button><button id="detach" hidden>Detach</button><button id="fuelFill" hidden>Fill diesel</button></div><div class="hint">WASD / arrows · Space handbrake · E mission · C camera · R / N / 1–5 · Q/Z shift</div><div class="shift-dock" aria-label="Transmission"><div class="shift-top"><span>TRANSMISSION</span><span id="shiftMode">FORWARD</span></div><div class="shift-row"><button data-shift="-1" aria-label="Reverse">R</button><button data-shift="0" aria-label="Neutral">N</button><button data-shift="1" aria-label="Forward first gear">F</button></div><div class="shift-row"><button data-shift="down" aria-label="Downshift">−</button><strong id="shiftCurrent">1</strong><button data-shift="up" aria-label="Upshift">+</button></div><div id="shiftStatus" role="status" class="shift-status">Tap + / − to shift</div></div><div class="controls"><div class="controlset"><button class="pedal" data-hold="left">◀<small>LEFT</small></button><button class="pedal" data-hold="right">▶<small>RIGHT</small></button></div><div class="controlset"><button class="pedal brake" data-hold="brake">▮▮<small>BRAKE</small></button><button class="pedal gas" data-hold="gas">▲<small>ACCEL</small></button></div></div></div><section id="overlay" class="overlay"><div class="menu"><div class="eyebrow">Kerala · Western Ghats / 1.9</div><div data-page="home"><h1>SABARIMALA <span>TRACTOR SIMULATOR</span></h1><p>A Kerala mountain goods transport experience.</p><label class="small" for="cargoChoice">Mission cargo</label> <select id="cargoChoice" class="gear"><option value="supplies">Supply boxes · 1,200 kg</option><option value="food">Food packages · 850 kg</option><option value="materials">Construction materials · 1,600 kg</option><option value="return">Return to Pamba · empty crates · 150 kg</option><option value="shop0">Tea shop supplies · 600 kg</option><option value="shop1">Water stall supplies · 900 kg</option><option value="shop2">Annadanam supplies · 1,000 kg</option><option value="shop3">General store supplies · 750 kg</option></select><div class="menu-grid"><button class="primary" id="start">Start journey</button><button id="continue">Continue journey</button><button data-nav="online">Online multiplayer</button><button data-nav="garage">Vehicle garage</button><button data-nav="settings">Settings</button><button data-nav="controls">Controls</button><button data-nav="about">About</button></div></div><div data-page="online" hidden><h2>Online multiplayer</h2><p>Host a private convoy or join a friend. Up to 8 drivers. Your cargo journey starts automatically after connecting. Pause and open Online multiplayer to copy your invite.</p><div class="room-grid"><label>Driver name<input id="driverName" maxlength="28" placeholder="Your name" value="Driver"></label><label>Tractor name<select id="tractorName"></select></label><label>Room code<input id="roomCode" maxlength="6" placeholder="ABC123" autocomplete="off" autocapitalize="characters"></label><button id="joinRoom">Join room</button><button class="primary" id="createRoom">Create room</button><button id="copyRoom" disabled>Copy invite link</button><button id="leaveRoom" disabled>Leave room</button></div><p id="roomStatus" role="status">Connect through the room server for multiplayer.</p><input id="inviteLink" readonly hidden aria-label="Shareable invite link"><button data-nav="home">Back to main menu</button></div><div data-page="garage" hidden><h2>Vehicle garage</h2><p>Red goods tractor · steel-sided articulated trailer. One vehicle available. Simulation mass: 2,200 kg tractor, 850 kg trailer. Not manufacturer specifications.</p><button data-nav="home">Back</button></div><div data-page="settings" hidden><h2>Settings</h2><div class="settings-grid" id="settingsGrid"></div><div class="settings-grid"><label>Malayalam loudspeakers<input id="paEnabled" type="checkbox" checked></label><label>Show announcement banner<input id="showPA" type="checkbox" checked></label><label>Announcement volume<input id="paVolume" type="range" min="0" max="1" step=".05" value=".65"></label><label>Choose your music (MP3 / WAV)<input id="musicFile" type="file" accept="audio/*,.mp3,.wav,.ogg,.m4a"></label><label>Music volume<input id="musicVolume" type="range" min="0" max="1" step=".05" value=".40"></label></div><p class="small" id="musicName">Ganapathi Nadayil Thengayudachu (default)</p><p class="small">Pooja times are fictional in-game examples. Music stays on your device.</p><button id="fullscreen">Toggle fullscreen</button><p id="fsStatus"></p><button data-nav="home">Back</button></div><div data-page="controls" hidden><h2>Controls</h2><p>WASD / arrow keys drive. Press Space or tap P once to engage the parking brake; press again to release. E performs the mission action. C changes camera; H horn; L headlights; R/N/1–5 select gear; Q upshifts, Z downshifts. On mobile tap R, N or F (first gear), then +/− to shift. Stop before changing direction. P pauses. Hold the touch pedals to drive.</p><button data-nav="home">Back</button></div><div data-page="about" hidden><h2>About</h2><p>Original fictional Sabarimala-inspired mountain route. Version 1.9 · Reference diesel audio. Rough-road, fuel-stop and safety update. Free, offline, original procedural models. Engine loop derived from a supplied recording; confirm rights before public distribution.</p><button data-nav="home">Back</button></div><div data-page="result" hidden><h1>CARGO <span>DELIVERED</span></h1><p id="resultText"></p><button class="primary" id="returnCargo" hidden>Load return cargo</button><button id="resultFuel" hidden>Fill diesel at Pamba</button><button id="again">Main menu</button></div><div class="small" role="status" id="loading">Preparing forest route…</div><button id="installGame" hidden>Install game</button><div class="small" id="installStatus"></div><div class="small" id="saveStatus"></div></div></section></main><script>// Shared environment and settings, used by the React and offline editions.
 const WEATHER={day:{name:'Sunny day',sky:[.66,.76,.72],fog:[45,220],light:1},cloud:{name:'Cloudy',sky:[.52,.59,.60],fog:[32,155],light:.72},rain:{name:'Monsoon rain',sky:[.35,.43,.44],fog:[19,105],light:.54},fog:{name:'Mountain fog',sky:[.72,.76,.74],fog:[8,58],light:.8},night:{name:'Night',sky:[.035,.06,.11],fog:[15,105],light:.19}};
 const QUALITY={low:.75,medium:1,high:1.5};
-const DEFAULT_SETTINGS={weather:'day',quality:'medium',engine:.55,environment:.35,ui:.4,steering:1,camera:1,headlights:false};
+const mobileGraphics=matchMedia('(pointer: coarse)').matches;
+const DEFAULT_SETTINGS={weather:'day',quality:mobileGraphics?'low':'medium',engine:.55,environment:.35,ui:.4,steering:1,camera:1,headlights:false};
 const SETTINGS_KEY='sabarimala.settings.v5';
 function sanitizeSettings(value={}){let result={...DEFAULT_SETTINGS};for(let key of ['weather','quality'])if(Object.hasOwn(key==='weather'?WEATHER:QUALITY,value?.[key]))result[key]=value[key];for(let k of ['engine','environment','ui','steering','camera'])if(Number.isFinite(value?.[k]))result[k]=Math.max((k==='steering'||k==='camera') ? .5 : 0,Math.min((k==='steering'||k==='camera') ? 1.5 : 1,value[k]));if(typeof value?.headlights==='boolean')result.headlights=value.headlights;return result;}
 function readSettings(storage){try{return sanitizeSettings(JSON.parse((storage||localStorage).getItem(SETTINGS_KEY)||'{}'));}catch{return {...DEFAULT_SETTINGS};}}
@@ -47,14 +48,35 @@ const ENGINE_PCM="Sg6+EU0OKRDEFyQYURXtFNQTTxTUFJkT+A+1BcgAHQn+CSIC3gSMA+n0zfO6/U
 let context,engineBus,envBus,uiBus,engineLoop,engineFilter,engineLevel,noiseFilter,noiseGain,roadGain,roadFilter,birdClock=0,lastGear=null,lastBrake=false;
 async function unlockAudio(){try{if(!context){const AC=globalThis.AudioContext||globalThis.webkitAudioContext;if(!AC)return false;context=new AC();const bus=()=>{let g=context.createGain();g.gain.value=0;g.connect(context.destination);return g;};engineBus=bus();envBus=bus();uiBus=bus();const bytes=atob(ENGINE_PCM),sample=context.createBuffer(1,bytes.length/2,ENGINE_SAMPLE_RATE),pcm=sample.getChannelData(0);for(let i=0;i<pcm.length;i++){const u=bytes.charCodeAt(i*2)|(bytes.charCodeAt(i*2+1)<<8);pcm[i]=(u>=32768?u-65536:u)/32768;}engineLoop=context.createBufferSource();engineLoop.buffer=sample;engineLoop.loop=true;engineLoop.playbackRate.value=.64;engineFilter=context.createBiquadFilter();engineFilter.type='lowpass';engineFilter.frequency.value=1300;engineLevel=context.createGain();engineLevel.gain.value=.7;engineLoop.connect(engineFilter).connect(engineLevel).connect(engineBus);engineLoop.start();let b=context.createBuffer(1,context.sampleRate*2,context.sampleRate),a=b.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=Math.random()*2-1;let noise=context.createBufferSource();noise.buffer=b;noise.loop=true;noiseFilter=context.createBiquadFilter();noiseFilter.type='lowpass';noiseGain=context.createGain();noiseGain.gain.value=0;noise.connect(noiseFilter).connect(noiseGain).connect(envBus);roadFilter=context.createBiquadFilter();roadFilter.type='bandpass';roadGain=context.createGain();roadGain.gain.value=0;noise.connect(roadFilter).connect(roadGain).connect(engineBus);noise.start();}await context.resume();return context.state==='running';}catch{return false;}}
 function tone(freq,end,duration,volume,bus,type='sine'){if(!context||context.state!=='running'||!bus)return;let t=context.currentTime,o=context.createOscillator(),g=context.createGain();o.type=type;o.frequency.setValueAtTime(freq,t);o.frequency.exponentialRampToValueAtTime(end,t+duration);g.gain.setValueAtTime(volume,t);g.gain.exponentialRampToValueAtTime(.0001,t+duration);o.connect(g).connect(bus);o.start(t);o.stop(t+duration);}
-function horn(){if(context&&uiBus){uiBus.gain.setTargetAtTime(preferences.ui,context.currentTime,.025);tone(285,270,.42,.36,uiBus,'square');tone(395,380,.42,.13,uiBus,'triangle');}}
-function updateAudio(d,active,dt,gas=false,brake=false){if(!context||context.state!=='running'||!engineBus)return;let t=context.currentTime,smooth=(param,v)=>param.setTargetAtTime(v,t,.10);smooth(engineBus.gain,active&&d.engineRunning!==false?preferences.engine:0);smooth(envBus.gain,active?preferences.environment:0);smooth(uiBus.gain,preferences.ui);const mix=engineMix(d,gas);smooth(engineLoop.playbackRate,mix.rate);smooth(engineFilter.frequency,mix.cutoff);smooth(engineLevel.gain,mix.gain);smooth(noiseFilter.frequency,preferences.weather==='rain'?2400:350);smooth(noiseGain.gain,preferences.weather==='rain'?.22:.10);smooth(roadGain.gain,Math.min(.09,Math.abs(d.speed)*.010)+(brake?.04:0));smooth(roadFilter.frequency,brake?1300:260+Math.abs(d.speed)*80);if(!active){lastGear=null;lastBrake=false;return;}if(lastGear!==null&&lastGear!==d.gear)tone(170,65,.12,.14,uiBus,'triangle');lastGear=d.gear;if(brake&&!lastBrake&&Math.abs(d.speed)>1)tone(530,180,.20,.07,uiBus,'triangle');lastBrake=brake;birdClock+=dt;if(birdClock>5&&preferences.weather!=='rain'&&preferences.weather!=='night'){birdClock=0;tone(1400,2500,.18,.055,envBus);}}
+function horn(){
+  if(!context||!uiBus)return;
+  uiBus.gain.setTargetAtTime(preferences.ui,context.currentTime,.025);
+  const now=context.currentTime, envelope=context.createGain();
+  envelope.gain.setValueAtTime(.0001,now);
+  envelope.gain.exponentialRampToValueAtTime(.077,now+.023);
+  envelope.gain.exponentialRampToValueAtTime(.038,now+.125);
+  envelope.gain.exponentialRampToValueAtTime(.0001,now+.22);
+  envelope.connect(uiBus);
+  for(const [frequency,gain] of [[315,1],[423,.36]]){
+    const oscillator=context.createOscillator(), partial=context.createGain();
+    oscillator.type='triangle';
+    oscillator.frequency.setValueAtTime(frequency,now);
+    oscillator.frequency.exponentialRampToValueAtTime(frequency*.96,now+.22);
+    partial.gain.value=gain;
+    oscillator.connect(partial).connect(envelope);
+    oscillator.start(now);
+    oscillator.stop(now+.22);
+    oscillator.onended=()=>{oscillator.disconnect();partial.disconnect();if(gain===1)envelope.disconnect();};
+  }
+}
+function updateAudio(d,active,dt,gas=false,brake=false){if(!context||context.state!=='running'||!engineBus)return;let t=context.currentTime,smooth=(param,v)=>param.setTargetAtTime(v,t,.10);smooth(engineBus.gain,active&&d.engineRunning!==false?preferences.engine*(typeof voice!=='undefined'?voice.duck:1):0);smooth(envBus.gain,active?preferences.environment:0);smooth(uiBus.gain,preferences.ui);const mix=engineMix(d,gas);smooth(engineLoop.playbackRate,mix.rate);smooth(engineFilter.frequency,mix.cutoff);smooth(engineLevel.gain,mix.gain);smooth(noiseFilter.frequency,preferences.weather==='rain'?2400:350);smooth(noiseGain.gain,preferences.weather==='rain'?.22:.10);smooth(roadGain.gain,Math.min(.09,Math.abs(d.speed)*.010)+(brake?.04:0));smooth(roadFilter.frequency,brake?1300:260+Math.abs(d.speed)*80);if(!active){lastGear=null;lastBrake=false;return;}if(lastGear!==null&&lastGear!==d.gear)tone(170,65,.12,.14,uiBus,'triangle');lastGear=d.gear;if(brake&&!lastBrake&&Math.abs(d.speed)>1)tone(530,180,.20,.07,uiBus,'triangle');lastBrake=brake;birdClock+=dt;if(birdClock>5&&preferences.weather!=='rain'&&preferences.weather!=='night'){birdClock=0;tone(1400,2500,.18,.055,envBus);}}
 
 // Artistic calibration: source speed is a reference, not a measured engine RPM.
 function engineMix(d,gas=false){const clamp=(n,l,h)=>Math.max(l,Math.min(h,n));const rpm=clamp(Number(d.rpm)||750,750,2700);const load=gas?clamp(.55+Math.max(0,Number(d.grade)||0)*1.4+Math.max(0,Number(d.load)||0)/5000,0,1):0;return {rate:clamp(.58+(rpm-750)/1950*1.12,.58,1.70),cutoff:1100+(rpm-750)/1950*1700+load*1600,gain:.60+load*.65+(rpm-750)/1950*.15};}
 
 
 // Original fictional route, metres. Positive Z is the initial travel direction.
+// BEGIN GENERATED WORLD
 const W=4.3;
 // Seven rounded switchbacks, no intersecting horizontal road segments. Elevation follows travelled distance.
 const HAIRPIN_COUNT=7;
@@ -65,13 +87,42 @@ for(let leg=0;leg<8;leg++){let x=leg*42,from=leg===0?0:leg%2?205:45,to=leg%2?45:
 let summit=route.at(-13)[1];for(let i=route.length-13;i<route.length;i++)route[i][1]=summit;
 const lengths=[0];for(let i=1;i<route.length;i++)lengths.push(lengths[i-1]+Math.hypot(...route[i].map((v,k)=>v-route[i-1][k])));
 const total=lengths.at(-1);
+function sample(s) {
+  s = Math.max(0, Math.min(total, s));
+  let low = 1, high = lengths.length - 1;
+  while (low < high) {
+    const mid = (low + high) >>> 1;
+    if (lengths[mid] < s) low = mid + 1;
+    else high = mid;
+  }
+  const a = route[low - 1], b = route[low];
+  const t = (s - lengths[low - 1]) / (lengths[low] - lengths[low - 1]);
+  return {x:a[0]+(b[0]-a[0])*t, y:a[1]+(b[1]-a[1])*t,
+    z:a[2]+(b[2]-a[2])*t, heading:Math.atan2(b[0]-a[0], b[2]-a[2])};
+}
+// END GENERATED WORLD
 // Milestone 3 fictional route landmarks, measured along the spline.
 const sections=[{start:0,name:'Pamba loading yard'},{start:35,name:'Forest approach'},{start:total*.12,name:'Lower hairpins'},{start:total*.34,name:'Ridge road'},{start:total*.55,name:'Upper hairpins'},{start:total*.82,name:'Summit approach'},{start:total-25,name:'Sannidhanam unloading yard'}];
 function sectionAt(s){return sections.findLast(p=>s>=p.start)?.name||sections[0].name;}
 
-function nearest(x,z){let best=1e20,result;for(let i=1;i<route.length;i++){let a=route[i-1],b=route[i],dx=b[0]-a[0],dz=b[2]-a[2],t=Math.max(0,Math.min(1,((x-a[0])*dx+(z-a[2])*dz)/(dx*dx+dz*dz))),xx=a[0]+t*dx,zz=a[2]+t*dz,d=(x-xx)**2+(z-zz)**2;if(d<best){best=d;result={x:xx,z:zz,y:a[1]+(b[1]-a[1])*t,d:Math.sqrt(d),s:lengths[i-1]+(lengths[i]-lengths[i-1])*t,heading:Math.atan2(dx,dz)};}}return result;}
+const roadSegments=route.slice(1).map((b,index)=>{
+  const a=route[index],dx=b[0]-a[0],dz=b[2]-a[2];
+  return {a,dx,dz,dy:b[1]-a[1],inverse:1/(dx*dx+dz*dz),
+    heading:Math.atan2(dx,dz),s:lengths[index],length:lengths[index+1]-lengths[index]};
+});
+function nearest(x,z){
+  let best=Infinity,segment,progress=0;
+  for(const q of roadSegments){
+    const dx=x-q.a[0],dz=z-q.a[2];
+    const t=Math.max(0,Math.min(1,(dx*q.dx+dz*q.dz)*q.inverse));
+    const distance=(dx-t*q.dx)**2+(dz-t*q.dz)**2;
+    if(distance<best){best=distance;segment=q;progress=t;}
+  }
+  const {a,dx,dy,dz,s,length,heading}=segment;
+  return {x:a[0]+progress*dx,y:a[1]+progress*dy,z:a[2]+progress*dz,
+    d:Math.sqrt(best),s:s+progress*length,heading};
+}
 function ground(x,z){if(x< -18&&x> -54&&z> -25&&z<66)return -3.2;if(x<-19&&x>-32&&z>=66&&z<122)return nearest(0,z).y-3.4;let p=nearest(x,z),d=Math.max(0,p.d-W-1);return p.y-.50+Math.min(12,d*.34)*(Math.sin(x*.08+z*.035)*.75+.25)+Math.min(d,12)*.08*Math.sin(z*.22);}
-function sample(s){s=Math.max(0,Math.min(total,s));let i=1;while(lengths[i]<s&&i<route.length-1)i++;let a=route[i-1],b=route[i],t=(s-lengths[i-1])/(lengths[i]-lengths[i-1]);return {x:a[0]+(b[0]-a[0])*t,y:a[1]+(b[1]-a[1])*t,z:a[2]+(b[2]-a[2])*t,heading:Math.atan2(b[0]-a[0],b[2]-a[2])};}
 function mesh(){return {p:[],n:[],c:[]};}
 function tri(m,a,b,c,color){let u=b.map((v,i)=>v-a[i]),v=c.map((v,i)=>v-a[i]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],l=Math.hypot(...n)||1;n=n.map(v=>v/l);for(let p of [a,b,c]){m.p.push(...p);m.n.push(...n);m.c.push(...color);}}
 function quad(m,a,b,c,d,col){tri(m,a,b,c,col);tri(m,a,c,d,col);}
@@ -208,7 +259,7 @@ function toggleMusic(){paState.musicEnabled=!paState.musicEnabled;if(!paState.mu
 function resumeMusic(){if(musicUrl&&paState.musicEnabled){const a=getMusic();a.volume=paState.musicVolume;a.play().catch(()=>{});}}
 function resetPA(){lastSpeaker=-1;lastTime=-Infinity;clock=0;lastElapsed=0;clipIndex=0;paState.caption='';if(paAudio){paAudio.pause();paAudio.currentTime=0;}}
 function announcementIndex(s,heading,seq){if(Math.cos(heading-sample(s).heading)<0)return seq%3===1?2:5;if(s<80)return 0;if(s>total-100)return 4;if(seq%4===3)return 3;return seq%2===0?1:2;}
-function updatePA(d,active,dt){if(typeof Audio==='undefined')return;if(d.elapsed+1<lastElapsed)resetPA();lastElapsed=d.elapsed;clock+=active?Math.max(0,Math.min(.2,dt)):0;const p=nearbySpeaker(d.s),distance=p?Math.abs(p.s-d.s):Infinity;const audible=active&&paState.enabled&&distance<50;if(!active||!paState.enabled){if(paAudio&&!paAudio.paused)paAudio.pause();paState.caption='';}else if(audible&&p&&(lastSpeaker!==p.s||clock-lastTime>48)&&clock-lastTime>22){const a=getPA(),idx=announcementIndex(d.s,d.heading,clipIndex++);a.src=PA_CLIPS[idx];a.volume=paState.volume*Math.max(.12,1-distance/65);paState.caption=PA_TEXT[idx];lastSpeaker=p.s;lastTime=clock;a.play().catch(()=>{paState.caption='';});}else if(paAudio&&!paAudio.paused){paAudio.volume=paState.volume*Math.max(0,1-distance/65);if(distance>65){paAudio.pause();paState.caption='';}}if(active&&paState.musicEnabled&&!musicAudio)resumeMusic();if(musicAudio){musicAudio.volume=paState.musicVolume*(paAudio&&!paAudio.paused ? .28 : 1);if(!active||!paState.musicEnabled)musicAudio.pause();else if(musicUrl&&musicAudio.paused&&!wasActive)musicAudio.play().catch(()=>{});}wasActive=active;}
+function updatePA(d,active,dt){if(typeof Audio==='undefined')return;if(d.elapsed+1<lastElapsed)resetPA();lastElapsed=d.elapsed;clock+=active?Math.max(0,Math.min(.2,dt)):0;const p=nearbySpeaker(d.s),distance=p?Math.abs(p.s-d.s):Infinity;const audible=active&&paState.enabled&&distance<50;if(!active||!paState.enabled){if(paAudio&&!paAudio.paused)paAudio.pause();paState.caption='';}else if(audible&&p&&(lastSpeaker!==p.s||clock-lastTime>48)&&clock-lastTime>22){const a=getPA(),idx=announcementIndex(d.s,d.heading,clipIndex++);a.src=PA_CLIPS[idx];a.volume=paState.volume*Math.max(.12,1-distance/65);paState.caption=PA_TEXT[idx];lastSpeaker=p.s;lastTime=clock;a.play().catch(()=>{paState.caption='';});}else if(paAudio&&!paAudio.paused){paAudio.volume=paState.volume*Math.max(0,1-distance/65);if(distance>65){paAudio.pause();paState.caption='';}}if(active&&paState.musicEnabled&&!musicAudio)resumeMusic();if(musicAudio){musicAudio.volume=paState.musicVolume*(typeof voice!=='undefined'?voice.duck:1)*(paAudio&&!paAudio.paused ? .28 : 1);if(!active||!paState.musicEnabled)musicAudio.pause();else if(musicUrl&&musicAudio.paused&&!wasActive)musicAudio.play().catch(()=>{});}wasActive=active;}
 
 
 
@@ -237,7 +288,7 @@ function step(v,dt){if(!Number.isFinite(dt)||dt<=0||v.done)return;dt=Math.min(dt
  // Combined rolling mass, grade force and speed-dependent drag. Rough mountain road and handbrake included.
  let a=(dir*traction*throttle)/mass-10.9*Math.sin(Math.atan(slope*1.18))-(.20+.07*roadRoughness(v.s))*v.speed;if(v.gear!==0&&v.speed*dir>limit)a-=dir*Math.min(3.0,(Math.abs(v.speed)-limit)*.70);if(input.brake)a-=Math.sign(v.speed||a)*6.7;if(input.handbrake)a-=Math.sign(v.speed||a)*11.2;let old=v.speed;v.speed+=a*dt;if((input.brake||input.handbrake)&&(old*v.speed<=0||Math.abs(old)<.18))v.speed=0;if(!throttle&&Math.abs(slope)<.025&&Math.abs(v.speed)<.07)v.speed=0;v.speed=clamp(v.speed,-8,14.4); // Global safety cap; shifting never instantly changes road speed.
  if(Math.abs(v.trailer.angle)>1.35&&v.speed<0)v.speed*=Math.exp(-dt*5);
- v.heading+=v.speed*Math.tan(v.steer)/VEHICLE.wheelbase*dt;let x=v.x+Math.sin(v.heading)*v.speed*dt,z=v.z+Math.cos(v.heading)*v.speed*dt,q=nearest(x,z);v.off=q.d>W-1.0;if(q.d>W+.25){v.speed*=.35;}else{v.x=x;v.z=z;}let p=nearest(v.x,v.z);v.y=p.y+.025;v.s=p.s;v.pitch+=(Math.atan(slope)-v.pitch)*Math.min(1,dt*8);v.spin+=v.speed*dt/.63;followTrailer(v,dt);
+ const oldX=v.x,oldZ=v.z;v.heading+=v.speed*Math.tan(v.steer)/VEHICLE.wheelbase*dt;let x=v.x+Math.sin(v.heading)*v.speed*dt,z=v.z+Math.cos(v.heading)*v.speed*dt,q=nearest(x,z);v.off=q.d>W-1.0;if(q.d>W+.25){v.speed*=.35;}else{v.x=x;v.z=z;}let p=q.d>W+.25?nearest(v.x,v.z):q;v.y=p.y+.025;v.s=p.s;v.pitch+=(Math.atan(slope)-v.pitch)*Math.min(1,dt*8);v.spin+=Math.sign(v.speed)*Math.hypot(v.x-oldX,v.z-oldZ)/.63;followTrailer(v,dt);
  if(v.trailer.off){v.speed*=Math.exp(-dt*1.1);v.cargo=clamp(v.cargo-dt*1.8*Math.abs(v.speed),0,100);}const side=Math.abs(v.speed*v.speed*Math.tan(v.steer)/VEHICLE.wheelbase);if(side>2.8)v.cargo=clamp(v.cargo-dt*(side-2.8)*.7,0,100);v.stability=clamp(100-side*13-Math.abs(v.trailer.angle)*27-(v.trailer.off?30:0)-(input.handbrake?8:0),0,100);v.rpm+=(clamp(750+(v.gear===0?0:Math.abs(v.speed)/Math.max(limit,1)*1450)+(input.gas?480:0),750,2700)-v.rpm)*Math.min(1,dt*5);v.elapsed+=dt;v.done=v.s>total-7&&Math.abs(v.speed)<.65;}
 function recover(v,reverse=false){let ss=Math.max(6,Math.min(total-6,v.s+(reverse?4:-4))),p=sample(ss);Object.assign(v,p,{s:ss,heading:p.heading+(reverse?Math.PI:0)},{speed:0,steer:0,pitch:0,done:false,rpm:750,stability:100,off:false,grade:0});v.trailer=newTrailer(v);clearInput();}
 
@@ -268,25 +319,253 @@ function readMission(storage){try{const m=JSON.parse((storage||localStorage).get
 function missionVisual(m){const d=m.drive;return {...d,loaded:d.load>0,trailer:m.phase==='attach'?{...d.trailer,x:d.trailer.x-Math.sin(d.heading)*.55,z:d.trailer.z-Math.cos(d.heading)*.55}:d.trailer};}
 
 
+// BEGIN GENERATED TRAFFIC
 const TRACTOR_NAMES=['പമ്പാവാസൻ','കണ്ണൻവാസൻ','മണികണ്ഠൻ','ശരണഘോഷം','അയ്യപ്പൻ','മലവാസൻ','ഹരിഹരസുതൻ','ശബരീശൻ','മകരജ്യോതി','നീലിമല','പൊന്നമ്പലം','ധർമ്മശാസ്താവ്','വനവാസൻ'];
-const TRAFFIC_CARGOS=['supplies','food','materials','water','return','empty'];
-const convoy={room:'',id:'',token:'',epoch:0,peers:[],localName:TRACTOR_NAMES[0],driver:'Driver',server:'',clockOffset:0,busy:false};
-function laneAt(s,dir){let p=sample(s),o=-dir*1.95;return {...p,x:p.x+Math.cos(p.heading)*o,z:p.z-Math.sin(p.heading)*o,y:p.y+.06,heading:p.heading+(dir<0?Math.PI:0)};}
-function trafficAt(seconds,near=0,limit=8){let list=[];for(let i=0;i<12;i++){let dir=i%2===0?1:-1,rate=2.6+(i%3)*.32,span=total-44,offset=(i*span/12+seconds*rate)%span;if(offset<0)offset+=span;let s=dir>0?22+offset:total-22-offset;if(Math.abs(s-near)>145)continue;let p=laneAt(s,dir),t=laneAt(s-dir*5.35,dir),f=sample(s+2),b=sample(s-2),pitch=Math.atan2((f.y-b.y)*dir,4);list.push({...p,s,speed:rate,steer:0,spin:seconds*rate/.63,pitch,loaded:i%6!==5,cargoType:TRAFFIC_CARGOS[i%6],tractorName:TRACTOR_NAMES[(i+1)%TRACTOR_NAMES.length],driver:'',ai:true,trailer:{...t,s:s-dir*5.35,pitch,spin:seconds*rate/.63}});}return list.sort((a,b)=>Math.abs(a.s-near)-Math.abs(b.s-near)).slice(0,limit);}
-function trafficClock(elapsed){return convoy.room?Math.max(0,(Date.now()+convoy.clockOffset-convoy.epoch)/1000):elapsed;}
-function visibleVehicles(v){let nearby=trafficAt(trafficClock(v.elapsed),v.s,5);for(let p of convoy.peers){if(Math.abs(p.s-v.s)>170||Math.hypot(p.x-v.x,p.z-v.z)>165)continue;nearby.push(p);}return nearby.sort((a,b)=>Math.hypot(a.x-v.x,a.z-v.z)-Math.hypot(b.x-v.x,b.z-v.z)).slice(0,8);}
+const TRAFFIC_CARGOS = ['supplies','food','materials','water','return','empty'];
+const TRAFFIC_STEP = .05;
+
+function trafficLane(s, dir, offset) {
+  const p = sample(s);
+  const side = -dir * offset;
+  return {x:p.x + Math.cos(p.heading)*side, y:p.y+.06,
+    z:p.z - Math.sin(p.heading)*side, heading:p.heading+(dir<0?Math.PI:0)};
+}
+
+function createTraffic() {
+  return Array.from({length:12}, (_, i) => {
+    const dir = i % 2 === 0 ? 1 : -1;
+    const offset = i * (total-44)/12;
+    const cruise = 2.6+(i%3)*.32;
+    return {id:'traffic-'+i, i, dir, cruise, speed:cruise,
+      s:dir>0?22+offset:total-22-offset, offset:1.95, spin:0,
+      trailerSpin:0, steer:0, braking:false, cut:0};
+  });
+}
+
+function trafficPose(car) {
+  const {i, id, s, dir, speed, offset, spin, trailerSpin, steer, braking, cut} = car;
+  const p = trafficLane(s,dir,offset);
+  const axle = trafficLane(s-dir*5.35,dir,offset);
+  const hx = p.x-Math.sin(p.heading)*1.7, hz = p.z-Math.cos(p.heading)*1.7;
+  const yaw = Math.atan2(hx-axle.x,hz-axle.z);
+  const pitch = Math.atan2((sample(s+2).y-sample(s-2).y)*dir,4);
+  return {...p,id,s,speed,steer,spin,braking,cut,pitch,ai:true,attached:true,loaded:i%6!==5,
+    tractorName:TRACTOR_NAMES[(i+1)%TRACTOR_NAMES.length],cargoType:TRAFFIC_CARGOS[i%6],
+    trailer:{...axle,x:hx-Math.sin(yaw)*3.65,z:hz-Math.cos(yaw)*3.65,
+      heading:yaw,pitch:Math.atan2(p.y-axle.y,5.35),spin:trailerSpin}};
+}
+
+function trafficTarget(car, obstacles) {
+  let speed = car.cruise, yielding = false;
+  for (const obstacle of obstacles) {
+    if (Math.abs(obstacle.s-car.s)>29) continue;
+    const road = sample(obstacle.s);
+    const facing = obstacle.heading-road.heading;
+    const motion = Math.abs(obstacle.speed)>.25 ? Math.sign(obstacle.speed) : 1;
+    const opposing = Math.cos(facing)*motion*car.dir < -.25;
+    for (const point of [obstacle, obstacle.trailer]) {
+      if (!point) continue;
+      const dx = point.x-road.x, dz = point.z-road.z;
+      const ahead = (obstacle.s-car.s)*car.dir +
+        (dx*Math.sin(road.heading)+dz*Math.cos(road.heading))*car.dir;
+      if (ahead < -4 || ahead > 24) continue;
+      const side = (dx*Math.cos(road.heading)-dz*Math.sin(road.heading))*car.dir;
+      if (opposing) yielding = true;
+      const collision = Math.abs(side+car.offset)<2.65;
+      if (collision && ahead>=-3) {
+        speed = Math.min(speed, ahead<7.35?0:(ahead-7)*.43);
+      } else if (opposing) {
+        speed = Math.min(speed, Math.max(.95,(ahead-8)*.22));
+      }
+    }
+  }
+  return {speed,offset:yielding?2.85:1.95};
+}
+
+function stepTraffic(fleet, obstacles, dt) {
+  for (const car of fleet) {
+    const old = car.speed>.001 ? trafficPose(car).trailer : null;
+    const target = trafficTarget(car,obstacles);
+    const nextSpeed = car.speed + Math.max(-4.2*dt,Math.min(1.35*dt,target.speed-car.speed));
+    car.braking = target.speed < car.cruise-.15 && nextSpeed < car.speed+.01;
+    car.speed = nextSpeed;
+    const movement = car.dir*car.speed*dt;
+    car.s += movement;
+    if (car.s>total-22 || car.s<22) {
+      car.s = car.dir>0?22:total-22;
+      car.offset = 1.95;
+      car.cut++;
+      continue;
+    }
+    const shift = car.speed*Math.max(-.32,Math.min(.32,target.offset-car.offset))*dt;
+    car.offset += shift;
+    car.steer = Math.atan2(-shift,Math.max(.01,Math.abs(movement)));
+    car.spin += Math.hypot(movement,shift)/.63;
+    if (car.speed>.001) {
+      if (old) {
+        const next = trafficPose(car).trailer;
+        car.trailerSpin += Math.hypot(next.x-old.x,next.z-old.z)/.63;
+      } else car.trailerSpin += Math.abs(movement)/.63;
+    }
+  }
+}
+// END GENERATED TRAFFIC
+// BEGIN GENERATED SNAPSHOTS
+const SNAPSHOT_DELAY = 165;
+const SNAPSHOT_EXTRAPOLATION = 115;
+function headingDelta(from,to) {
+  return Math.atan2(Math.sin(to-from),Math.cos(to-from));
+}
+
+function blendPose(a,b,t) {
+  const mix = key => a[key]+(b[key]-a[key])*t;
+  return {...(t<1?a:b), x:mix('x'), y:mix('y'), z:mix('z'),
+    heading:a.heading+headingDelta(a.heading,b.heading)*t,
+    pitch:mix('pitch'),spin:mix('spin')};
+}
+
+function blendSnapshot(a,b,t) {
+  const pose = blendPose(a,b,t);
+  const trailer = blendPose(a.trailer,b.trailer,t);
+  if (a.attached && b.attached){
+    trailer.x=pose.x-Math.sin(pose.heading)*1.7-Math.sin(trailer.heading)*3.65;
+    trailer.z=pose.z-Math.cos(pose.heading)*1.7-Math.cos(trailer.heading)*3.65;
+  }
+  return {...pose,
+    s:a.s+(b.s-a.s)*t, speed:a.speed+(b.speed-a.speed)*t,
+    steer:a.steer+(b.steer-a.steer)*Math.min(t,1),
+    trailer};
+}
+
+function receiveSnapshots(tracks, states) {
+  const ids = new Set(states.map(state=>state.id));
+  for (const id of tracks.keys()) if (!ids.has(id)) tracks.delete(id);
+  for (const state of states) {
+    const track = tracks.get(state.id) || [];
+    const previous = track.at(-1);
+    if (previous && state.at<=previous.at) continue;
+    if (previous && (state.cut!==previous.cut ||
+        Math.hypot(state.x-previous.x,state.z-previous.z)>Math.max(8,(state.at-previous.at)*.024))) {
+      track.length = 0;
+    }
+    track.push(state);
+    if (track.length>12) track.shift();
+    tracks.set(state.id,track);
+  }
+}
+
+function sampleSnapshots(tracks, now) {
+  const result = [];
+  for (const track of tracks.values()) {
+    const first = track[0], last = track.at(-1);
+    if (now-last.at>1000) continue;
+    const next = track.findIndex(state=>state.at>=now);
+    if (next===0 || track.length===1) {
+      result.push(first);
+      continue;
+    }
+    const b = next<0 ? last : track[next];
+    const a = next<0 ? track.at(-2) : track[next-1];
+    const t = (Math.min(now,b.at+SNAPSHOT_EXTRAPOLATION)-a.at)/(b.at-a.at);
+    if (t>1 && Math.abs(b.speed)<.1) result.push(b);
+    else result.push(blendSnapshot(a,b,t));
+  }
+  return result;
+}
+// END GENERATED SNAPSHOTS
+const convoy={room:'',id:'',token:'',epoch:0,peers:[],traffic:[],tracks:new Map(),
+  localName:TRACTOR_NAMES[0],driver:'Driver',server:'',clockOffset:0,busy:false};
+let offlineFleet=createTraffic(), offlineAge=0, offlineTraffic=offlineFleet.map(trafficPose);
+function updateSceneTraffic(v) {
+  if (convoy.room) {
+    const states=sampleSnapshots(convoy.tracks,Date.now()+convoy.clockOffset-SNAPSHOT_DELAY);
+    convoy.peers=states.filter(p=>!p.ai);
+    convoy.traffic=states.filter(p=>p.ai);
+    return;
+  }
+  if(v.elapsed===0 && offlineAge>0) {
+    offlineFleet=createTraffic();
+    offlineAge=0;
+    offlineTraffic=offlineFleet.map(trafficPose);
+  }
+}
+function advanceOfflineTraffic(v,dt) {
+  offlineAge+=dt;
+  stepTraffic(offlineFleet,[v],dt);
+  offlineTraffic=offlineFleet.map(trafficPose);
+}
+function visibleVehicles(v){
+  const near=[];
+  for(const q of (convoy.room?[...convoy.traffic,...convoy.peers]:offlineTraffic)){
+    if(Math.abs(q.s-v.s)>170)continue;
+    const distance=(q.x-v.x)**2+(q.z-v.z)**2;
+    if(distance<165**2)near.push({q,distance});
+  }
+  near.sort((a,b)=>a.distance-b.distance);
+  return near.slice(0,preferences.quality==='low'?5:8).map(({q})=>q);
+}
 // Local proximity braking, not a server-authoritative physics collision system.
-function trafficHazard(v,vehicles){for(let q of vehicles){for(let p of [q,q.trailer]){if(!p)continue;let dx=p.x-v.x,dz=p.z-v.z,side=Math.cos(v.heading)*dx-Math.sin(v.heading)*dz,ahead=Math.sin(v.heading)*dx+Math.cos(v.heading)*dz;if(Math.abs(side)<1.75&&ahead*Math.sign(v.speed||1)>0&&Math.abs(ahead)<Math.max(4.4,Math.abs(v.speed)*1.1+3.5))return true;}}return false;}
+function trafficHazard(v,vehicles){for(let q of vehicles){for(let p of [q,q.trailer]){if(!p)continue;let dx=p.x-v.x,dz=p.z-v.z,side=Math.cos(v.heading)*dx-Math.sin(v.heading)*dz,ahead=Math.sin(v.heading)*dx+Math.cos(v.heading)*dz;if(Math.abs(side)<1.75&&ahead*Math.sign(v.speed||(v.gear<0?-1:1))>0&&Math.abs(ahead)<Math.max(4.4,Math.abs(v.speed)*1.1+3.5))return true;}}return false;}
 // Projected front decal and floating online names; uses native Malayalam font shaping.
 function renderVehicleLabels(canvas,project,eye,vehicles){const layer=document.getElementById('vehicleLabels');if(!layer)return;let w=canvas.clientWidth,h=canvas.clientHeight;if(layer.width!==w||layer.height!==h){layer.width=w;layer.height=h;}let c=layer.getContext('2d');c.clearRect(0,0,w,h);for(let v of vehicles){let dx=eye[0]-v.x,dz=eye[2]-v.z,dist=Math.hypot(dx,dz),front=dx*Math.sin(v.heading)+dz*Math.cos(v.heading);if(dist>110)continue;let a=project([v.x,v.y+3.15,v.z]);if(v.driver&&a&&dist<90){c.font='600 12px system-ui';let t=v.driver+' · '+(v.cargoType||'cargo');let tw=c.measureText(t).width;c.fillStyle='#10241ddc';c.fillRect(a[0]-tw/2-5,a[1]-17,tw+10,20);c.fillStyle='#fff';c.textAlign='center';c.fillText(t,a[0],a[1]-3);}if(front<1||dist>55)continue;let s=Math.sin(v.heading),co=Math.cos(v.heading),at=(x,y)=>project([v.x+co*x+s*2.99,v.y+y,v.z-s*x+co*2.99]),l=at(-.86,1.43),r=at(.86,1.43),top=at(0,1.61),bottom=at(0,1.24);if(!l||!r||!top||!bottom)continue;let len=Math.hypot(r[0]-l[0],r[1]-l[1]),height=Math.hypot(top[0]-bottom[0],top[1]-bottom[1]);if(len<7||height<2)continue;c.save();c.translate((l[0]+r[0])/2,(l[1]+r[1])/2);c.rotate(Math.atan2(l[1]-r[1],l[0]-r[0]));if(Math.abs(Math.atan2(l[1]-r[1],l[0]-r[0]))>Math.PI/2)c.rotate(Math.PI);c.fillStyle='#f0e8cc';c.fillRect(-len/2,-height/2,len,height);c.fillStyle='#7c1712';c.font=`bold ${Math.max(4,height*.80)}px "Noto Sans Malayalam", "Nirmala UI", Kartika, sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText(v.tractorName||TRACTOR_NAMES[0],0,0,len*.94);c.restore();}}
 
 
 
 async function roomRequest(action,payload={}){if(!['http:','https:'].includes(location.protocol))throw Error('Open the game through the multiplayer server first. Offline driving still works.');const root=convoy.server||location.origin;const response=await fetch(root+'/api/'+action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(6500)});if(!response.headers.get('content-type')?.includes('application/json'))throw Error('Multiplayer server not available. Run npm start on the host.');const data=await response.json();if(!response.ok)throw Error(data.error||'Room request failed');return data;}
-async function connectRoom(action,code,driver,tractorName){if(convoy.room)await leaveRoom();let data=await roomRequest(action,{code,driver,tractorName});Object.assign(convoy,{room:data.code,id:data.id,token:data.token,epoch:data.epoch,clockOffset:data.now-Date.now(),peers:[],driver,localName:tractorName});return data;}
-async function leaveRoom(){let {room,id,token}=convoy;Object.assign(convoy,{room:'',id:'',token:'',peers:[]});if(room)try{await roomRequest('leave',{code:room,id,token});}catch{}}
-function networkState(m,paused){let d=m.drive,fields=['x','y','z','s','heading','pitch','speed','steer','spin'];let q=Object.fromEntries(fields.map(k=>[k,d[k]]));return {...q,speed:paused?0:d.speed,loaded:d.load>0,cargoType:m.goods,braking:input.brake||input.handbrake,trailer:Object.fromEntries(['x','y','z','heading','pitch','spin'].map(k=>[k,d.trailer[k]]))};}
-async function syncRoom(m,paused){if(!convoy.room||convoy.busy)return;convoy.busy=true;let room=convoy.room;try{let data=await roomRequest('sync',{code:room,id:convoy.id,token:convoy.token,state:networkState(m,paused)});if(room!==convoy.room)return;convoy.peers=data.peers;convoy.clockOffset=data.now-Date.now();return data;}finally{convoy.busy=false;}}
+async function connectRoom(action,code,driver,tractorName){
+  if(convoy.room)await leaveRoom();
+  const start=Date.now(),data=await roomRequest(action,{code,driver,tractorName});
+  Object.assign(convoy,{room:data.code,id:data.id,token:data.token,epoch:data.epoch,
+    clockOffset:data.now-(start+Date.now())/2,peers:[],traffic:[],tracks:new Map(),
+    busy:false,driver,localName:tractorName});
+  return data;
+}
+async function leaveRoom(){
+  const {room,id,token}=convoy;
+  Object.assign(convoy,{room:'',id:'',token:'',peers:[],traffic:[],tracks:new Map(),busy:false});
+  if(room)try{await roomRequest('leave',{code:room,id,token});}catch{}
+}
+let previousNetworkDrive, previousNetworkPosition, networkCut=0;
+function networkState(m,paused){
+  const d=missionVisual(m), {x,y,z,s,heading,pitch,speed,steer,spin}=d;
+  if(previousNetworkDrive!==m.drive || (previousNetworkPosition&&Math.hypot(x-previousNetworkPosition.x,z-previousNetworkPosition.z)>8))networkCut++;
+  previousNetworkDrive=m.drive;
+  previousNetworkPosition={x,z};
+  return {x,y,z,s,heading,pitch,speed:paused?0:speed,steer,spin,cut:networkCut,
+    attached:m.phase!=='attach',loaded:d.loaded,cargoType:m.goods,braking:input.brake||input.handbrake||autoBraking,
+    trailer:Object.fromEntries(['x','y','z','heading','pitch','spin'].map(k=>[k,d.trailer[k]]))};
+}
+async function syncRoom(m,paused){
+  if(!convoy.room||convoy.busy)return;
+  const {room,id,token}=convoy,start=Date.now();
+  convoy.busy=true;
+  try{
+    const data=await roomRequest('sync',{code:room,id,token,state:networkState(m,paused)});
+    if(id!==convoy.id)return;
+    const offset=data.now-(start+Date.now())/2;
+    convoy.clockOffset+=Math.max(-25,Math.min(25,offset-convoy.clockOffset))*.16;
+    receiveSnapshots(convoy.tracks,[...data.peers,...(data.traffic||[])]);
+    return data;
+  } catch(error) {
+    if(id===convoy.id)throw error;
+  } finally {
+    if(id===convoy.id)convoy.busy=false;
+  }
+}
+
+// Room-scoped WebRTC mesh; server relays signalling, never audio.
+const voice={peers:new Map(),stream:null,enabled:false,speaker:true,mode:'room',ptt:false,held:false,volume:1,busy:false,room:'',ice:[{urls:'stun:stun.l.google.com:19302'}],muted:new Set(),duck:1};
+function voiceAuth(){return {code:convoy.room,id:convoy.id,token:convoy.token};}
+function voiceSend(to,signal){return roomRequest('voice',{...voiceAuth(),to,signal});}
+function voiceClose(){for(const p of voice.peers.values()){p.pc.close();p.audio.remove();}voice.peers.clear();voice.stream?.getTracks().forEach(t=>t.stop());voice.stream=null;voice.enabled=false;voice.held=false;voice.room='';voice.duck=1;}
+function voiceTrack(){return voice.stream?.getAudioTracks()[0]||null;}
+function voiceApply(){const t=voiceTrack();if(t)t.enabled=voice.enabled&&(!voice.ptt||voice.held)&&!document.hidden;for(const [id,p] of voice.peers){p.audio.muted=!voice.speaker||voice.muted.has(id);}}
+async function voiceMic(){if(voice.enabled){voice.enabled=false;voice.stream?.getTracks().forEach(t=>t.stop());voice.stream=null;for(const p of voice.peers.values())await p.sender.replaceTrack(null);voiceApply();return;}if(!convoy.room)throw Error('Join a room first');if(voice.room!==convoy.room){voiceClose();voice.room=convoy.room;}if(!navigator.mediaDevices?.getUserMedia)throw Error('Microphone requires HTTPS');const room=convoy.room;const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true},video:false});if(room!==convoy.room){stream.getTracks().forEach(t=>t.stop());return;}voice.stream=stream;voice.enabled=true;voiceApply();for(const p of voice.peers.values())await p.sender.replaceTrack(voiceTrack());}
+function voicePeer(id){if(voice.peers.has(id))return voice.peers.get(id);const pc=new RTCPeerConnection({iceServers:voice.ice}),audio=document.createElement('audio');audio.autoplay=true;audio.playsInline=true;document.body.append(audio);const p={pc,audio,sender:pc.addTransceiver('audio',{direction:'sendrecv'}).sender,queue:[],chain:Promise.resolve()};voice.peers.set(id,p);if(voiceTrack())p.sender.replaceTrack(voiceTrack()).catch(()=>{});pc.ontrack=e=>{audio.srcObject=e.streams[0]||new MediaStream([e.track]);voiceApply();audio.play().catch(()=>{});};pc.onicecandidate=e=>{if(e.candidate)voiceSend(id,{candidate:e.candidate.toJSON()}).catch(()=>{});};return p;}
+async function voicePoll(){if(!convoy.room){if(voice.room)voiceClose();return;}if(voice.busy||typeof RTCPeerConnection==='undefined')return;voice.busy=true;try{if(voice.room!==convoy.room){voiceClose();voice.room=convoy.room;}const room=voice.room;const data=await roomRequest('voice',{...voiceAuth()});if(room!==convoy.room)return;voice.ice=data.ice;const ids=new Set(data.peers.map(q=>q.id));for(const [id,p] of voice.peers)if(!ids.has(id)||['failed','closed'].includes(p.pc.connectionState)){p.pc.close();p.audio.remove();voice.peers.delete(id);}for(const q of data.peers){if(!voice.peers.has(q.id)&&convoy.id<q.id){const p=voicePeer(q.id);await p.pc.setLocalDescription(await p.pc.createOffer());await voiceSend(q.id,{description:p.pc.localDescription.toJSON()});}}for(const msg of data.messages){if(!ids.has(msg.from))continue;const p=voicePeer(msg.from);try{if(msg.signal.description){await p.pc.setRemoteDescription(msg.signal.description);for(const c of p.queue.splice(0))await p.pc.addIceCandidate(c);if(msg.signal.description.type==='offer'){await p.pc.setLocalDescription(await p.pc.createAnswer());await voiceSend(msg.from,{description:p.pc.localDescription.toJSON()});}}else if(msg.signal.candidate){if(p.pc.remoteDescription)await p.pc.addIceCandidate(msg.signal.candidate);else p.queue.push(msg.signal.candidate);}}catch(e){console.warn('Voice negotiation',e);}}voiceApply();}catch(e){console.warn('Voice connection',e);}finally{voice.busy=false;}}
+function voiceUpdate(d){let audible=false;for(const [id,p] of voice.peers){const q=convoy.peers.find(x=>x.id===id);const gain=voice.mode==='nearby'?(q?Math.max(0,1-Math.hypot(q.x-d.x,q.z-d.z)/80):0):1;p.audio.volume=voice.volume*gain; if(!p.audio.muted&&gain>0&&p.speaking)audible=true;}voice.duck=(voiceTrack()?.enabled||audible)?.45:1;}
+
+async function voiceLevels(){for(const p of voice.peers.values()){try{const stats=await p.pc.getStats();let level=0;stats.forEach(r=>{if((r.type==='inbound-rtp'||r.type==='track')&&(r.kind==='audio'||r.mediaType==='audio'))level=Math.max(level,r.audioLevel||0);});p.speaking=level>.015;}catch{p.speaking=false;}}}
 
 
 
@@ -313,7 +592,7 @@ void main(){float fog=smoothstep(fogRange.x,fogRange.y,dist);vec3 c=color;if(sur
  const people=Array.from({length:12},(_,i)=>Array.from({length:4},(_,f)=>upload(makePilgrim(i,f))));
  const animals=Object.fromEntries(ANIMAL_KINDS.map(k=>[k,Array.from({length:4},(_,f)=>upload(makeAnimal(k,f)))]));
  function draw(m,model){gl.uniformMatrix4fv(loc.model,false,model);for(let [i,k] of ['pos','nor','col'].entries()){gl.bindBuffer(gl.ARRAY_BUFFER,m.b[i]);gl.enableVertexAttribArray(loc[k]);gl.vertexAttribPointer(loc[k],3,gl.FLOAT,false,0,0);}gl.drawArrays(gl.TRIANGLES,0,m.n);}
- return (v,mode=0)=>{let weather=WEATHER[preferences.weather],dpr=Math.min(devicePixelRatio||1,QUALITY[preferences.quality]),w=Math.round(canvas.clientWidth*dpr),h=Math.round(canvas.clientHeight*dpr);if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}gl.viewport(0,0,w,h);gl.clearColor(...weather.sky,1);gl.uniform3fv(loc.sky,weather.sky);gl.uniform2fv(loc.fogRange,weather.fog);gl.uniform1f(loc.daylight,weather.light);let lamps=nearbyLamps(v.x,v.z),lv=lamps.map(p=>[p.x,p.y,p.z]);while(lv.length<6)lv.push([9999,9999,9999]);gl.uniform3fv(loc['street[0]'],lv.flat());gl.uniform1f(loc.nightOn,Number(preferences.weather==='night'));gl.uniform1f(loc.emissive,0);gl.uniform1f(loc.opacity,1);gl.uniform1f(loc.beams,Number(preferences.headlights));gl.uniform3fv(loc.lamp,[v.x+Math.sin(v.heading)*1.6,v.y+1.25,v.z+Math.cos(v.heading)*1.6]);gl.uniform3fv(loc.forward,[Math.sin(v.heading),-.13,Math.cos(v.heading)]);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);let s=Math.sin(v.heading),c=Math.cos(v.heading),back=mode===1?17:13,up=mode===1?13:5.7;let desired=mode===2?[v.x-s*.25,v.y+2.35,v.z-c*.25]:[v.x-s*back,v.y+up,v.z-c*back];if(!eye||mode===2||Math.hypot(...eye.map((p,i)=>p-desired[i]))>25)eye=desired;else eye=eye.map((p,i)=>p+(desired[i]-p)*Math.min(.5,.14*preferences.camera));let target=[v.x+s*(mode===2?16:4),v.y+(mode===2?2.0:1.25),v.z+c*(mode===2?16:4)];gl.uniform3fv(loc.eye,eye);let vp=mul(projection(w/Math.max(1,h)),look(eye,target));gl.uniformMatrix4fv(loc.vp,false,vp);gl.uniform1f(loc.wet,Number(preferences.weather==='rain'));world.forEach((m,i)=>{gl.uniform1f(loc.surface,i<2?1:0);draw(m,I());});gl.uniform1f(loc.surface,0);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.uniform1f(loc.opacity,.32);for(let [q,sh] of [[v,shadow],[v.trailer,tshadow]])draw(sh,mul(mul(trans(q.x,q.y+.20,q.z),ry(q.heading)),rx(-q.pitch)));gl.uniform1f(loc.opacity,1);gl.depthMask(true);gl.disable(gl.BLEND);if(preferences.weather==='night'){gl.uniform1f(loc.emissive,1.8);for(let l of lamps)draw(bulb,trans(l.x,l.y,l.z));gl.uniform1f(loc.emissive,0);}for(let q of pilgrimStates(v.elapsed,preferences.quality,v.s))draw(people[q.i%12][q.frame],mul(trans(q.x,q.y,q.z),ry(q.heading)));for(let q of wildlifeStates(v.elapsed,preferences.quality,v.s))draw(animals[q.kind][q.frame],mul(trans(q.x,q.y,q.z),ry(q.heading)));let base=mul(mul(trans(v.x,v.y+Math.min(1,Math.abs(v.speed)*.45)*roadBump(v.s)*1.5,v.z),ry(v.heading)),rx(-v.pitch));draw(body,base);if(input.brake||input.handbrake){gl.uniform1f(loc.emissive,1.7);draw(brakeLights,base);gl.uniform1f(loc.emissive,0);}for(let wheel of wheels){let m=mul(base,trans(wheel.x,wheel.y,wheel.z));if(wheel.front)m=mul(m,ry(v.steer));draw(wheel.gpu,mul(m,rx(v.spin*.63/wheel.r)));}let t=v.trailer,tbase=mul(mul(trans(t.x,t.y,t.z),ry(t.heading)),rx(-t.pitch));draw(v.loaded===false?emptyTrailerBody:trailerBody,tbase);if(input.brake||input.handbrake){gl.uniform1f(loc.emissive,1.7);draw(trailerBrake,tbase);gl.uniform1f(loc.emissive,0);}for(let wheel of trailerWheels)draw(wheel.gpu,mul(mul(tbase,trans(wheel.x,wheel.y,wheel.z)),rx(t.spin)));let others=visibleVehicles(v);for(let q of others){let b=mul(mul(trans(q.x,q.y,q.z),ry(q.heading)),rx(-q.pitch));draw(body,b);for(let wh of wheels){let wm=mul(b,trans(wh.x,wh.y,wh.z));if(wh.front)wm=mul(wm,ry(q.steer));draw(wh.gpu,mul(wm,rx(q.spin*.63/wh.r)));}let t=q.trailer,tb=mul(mul(trans(t.x,t.y,t.z),ry(t.heading)),rx(-t.pitch));draw(emptyTrailerBody,tb);if(q.loaded)draw(cargoMeshes[q.cargoType]||cargoMeshes.supplies,tb);for(let wh of trailerWheels)draw(wh.gpu,mul(mul(tb,trans(wh.x,wh.y,wh.z)),rx(t.spin)));if(q.braking){gl.uniform1f(loc.emissive,1.7);draw(brakeLights,b);draw(trailerBrake,tb);gl.uniform1f(loc.emissive,0);}}let project=p=>{let a=[...p,1],r=[0,1,2,3].map(i=>a.reduce((n,x,j)=>n+x*vp[j*4+i],0));if(r[3]<.2||Math.abs(r[0]/r[3])>1.1||Math.abs(r[1]/r[3])>1.1)return null;return [(r[0]/r[3]+1)*canvas.clientWidth/2,(1-r[1]/r[3])*canvas.clientHeight/2];};renderVehicleLabels(canvas,project,eye,[...others,{...v,tractorName:convoy.localName,driver:''}]);};
+ return (v,mode=0)=>{let weather=WEATHER[preferences.weather],dpr=Math.min(devicePixelRatio||1,QUALITY[preferences.quality],mobileGraphics?1.25:Infinity),w=Math.round(canvas.clientWidth*dpr),h=Math.round(canvas.clientHeight*dpr);if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}gl.viewport(0,0,w,h);gl.clearColor(...weather.sky,1);gl.uniform3fv(loc.sky,weather.sky);gl.uniform2fv(loc.fogRange,weather.fog);gl.uniform1f(loc.daylight,weather.light);let lamps=nearbyLamps(v.x,v.z),lv=lamps.map(p=>[p.x,p.y,p.z]);while(lv.length<6)lv.push([9999,9999,9999]);gl.uniform3fv(loc['street[0]'],lv.flat());gl.uniform1f(loc.nightOn,Number(preferences.weather==='night'));gl.uniform1f(loc.emissive,0);gl.uniform1f(loc.opacity,1);gl.uniform1f(loc.beams,Number(preferences.headlights));gl.uniform3fv(loc.lamp,[v.x+Math.sin(v.heading)*1.6,v.y+1.25,v.z+Math.cos(v.heading)*1.6]);gl.uniform3fv(loc.forward,[Math.sin(v.heading),-.13,Math.cos(v.heading)]);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);let s=Math.sin(v.heading),c=Math.cos(v.heading),back=mode===1?17:13,up=mode===1?13:5.7;let desired=mode===2?[v.x-s*.25,v.y+2.35,v.z-c*.25]:[v.x-s*back,v.y+up,v.z-c*back];if(!eye||mode===2||Math.hypot(...eye.map((p,i)=>p-desired[i]))>25)eye=desired;else eye=eye.map((p,i)=>p+(desired[i]-p)*Math.min(.5,.14*preferences.camera));let target=[v.x+s*(mode===2?16:4),v.y+(mode===2?2.0:1.25),v.z+c*(mode===2?16:4)];gl.uniform3fv(loc.eye,eye);let vp=mul(projection(w/Math.max(1,h)),look(eye,target));gl.uniformMatrix4fv(loc.vp,false,vp);gl.uniform1f(loc.wet,Number(preferences.weather==='rain'));world.forEach((m,i)=>{gl.uniform1f(loc.surface,i<2?1:0);draw(m,I());});gl.uniform1f(loc.surface,0);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.uniform1f(loc.opacity,.32);for(let [q,sh] of [[v,shadow],[v.trailer,tshadow]])draw(sh,mul(mul(trans(q.x,q.y+.20,q.z),ry(q.heading)),rx(-q.pitch)));gl.uniform1f(loc.opacity,1);gl.depthMask(true);gl.disable(gl.BLEND);if(preferences.weather==='night'){gl.uniform1f(loc.emissive,1.8);for(let l of lamps)draw(bulb,trans(l.x,l.y,l.z));gl.uniform1f(loc.emissive,0);}for(let q of pilgrimStates(v.elapsed,preferences.quality,v.s))draw(people[q.i%12][q.frame],mul(trans(q.x,q.y,q.z),ry(q.heading)));for(let q of wildlifeStates(v.elapsed,preferences.quality,v.s))draw(animals[q.kind][q.frame],mul(trans(q.x,q.y,q.z),ry(q.heading)));let base=mul(mul(trans(v.x,v.y+Math.min(1,Math.abs(v.speed)*.45)*roadBump(v.s)*1.5,v.z),ry(v.heading)),rx(-v.pitch));draw(body,base);if(input.brake||input.handbrake||autoBraking){gl.uniform1f(loc.emissive,1.7);draw(brakeLights,base);gl.uniform1f(loc.emissive,0);}for(let wheel of wheels){let m=mul(base,trans(wheel.x,wheel.y,wheel.z));if(wheel.front)m=mul(m,ry(v.steer));draw(wheel.gpu,mul(m,rx(v.spin*.63/wheel.r)));}let t=v.trailer,tbase=mul(mul(trans(t.x,t.y,t.z),ry(t.heading)),rx(-t.pitch));draw(v.loaded===false?emptyTrailerBody:trailerBody,tbase);if(input.brake||input.handbrake||autoBraking){gl.uniform1f(loc.emissive,1.7);draw(trailerBrake,tbase);gl.uniform1f(loc.emissive,0);}for(let wheel of trailerWheels)draw(wheel.gpu,mul(mul(tbase,trans(wheel.x,wheel.y,wheel.z)),rx(t.spin)));let others=visibleVehicles(v);for(let q of others){let b=mul(mul(trans(q.x,q.y,q.z),ry(q.heading)),rx(-q.pitch));draw(body,b);for(let wh of wheels){let wm=mul(b,trans(wh.x,wh.y,wh.z));if(wh.front)wm=mul(wm,ry(q.steer));draw(wh.gpu,mul(wm,rx(q.spin*.63/wh.r)));}let t=q.trailer,tb=mul(mul(trans(t.x,t.y,t.z),ry(t.heading)),rx(-t.pitch));draw(emptyTrailerBody,tb);if(q.loaded)draw(cargoMeshes[q.cargoType]||cargoMeshes.supplies,tb);for(let wh of trailerWheels)draw(wh.gpu,mul(mul(tb,trans(wh.x,wh.y,wh.z)),rx(t.spin)));if(q.braking){gl.uniform1f(loc.emissive,1.7);draw(brakeLights,b);draw(trailerBrake,tb);gl.uniform1f(loc.emissive,0);}}let project=p=>{let a=[...p,1],r=[0,1,2,3].map(i=>a.reduce((n,x,j)=>n+x*vp[j*4+i],0));if(r[3]<.2||Math.abs(r[0]/r[3])>1.1||Math.abs(r[1]/r[3])>1.1)return null;return [(r[0]/r[3]+1)*canvas.clientWidth/2,(1-r[1]/r[3])*canvas.clientHeight/2];};renderVehicleLabels(canvas,project,eye,[...others,{...v,tractorName:convoy.localName,driver:''}]);};
 }
 
 
@@ -334,8 +613,8 @@ function createSoftwareRenderer(canvas){const ctx=canvas.getContext('2d',{alpha:
 function grainTile(){const c=document.createElement('canvas');c.width=c.height=96;const g=c.getContext('2d'),d=g.createImageData(96,96);let seed=892;for(let i=0;i<d.data.length;i+=4){seed=(Math.imul(seed,1664525)+1013904223)>>>0;let n=seed/4294967296;d.data[i]=d.data[i+1]=d.data[i+2]=n>.52?225:30;d.data[i+3]=Math.round(Math.abs(n-.52)*100);}g.putImageData(d,0,0);return ctx.createPattern(c,'repeat');}const grain=grainTile();
 return (v,mode=0)=>{let w=Math.max(1,Math.round(canvas.clientWidth*Math.min(1,preferences.quality==='low'?.75:1))),h=Math.max(1,Math.round(canvas.clientHeight*Math.min(1,preferences.quality==='low'?.75:1)));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}let weather=WEATHER[preferences.weather],s=Math.sin(v.heading),c=Math.cos(v.heading),back=mode===1?17:13,up=mode===1?13:5.7,desired=mode===2?[v.x-s*.25,v.y+2.35,v.z-c*.25]:[v.x-s*back,v.y+up,v.z-c*back];if(!eye||mode===2||Math.hypot(...eye.map((p,i)=>p-desired[i]))>25)eye=desired;else eye=eye.map((p,i)=>p+(desired[i]-p)*.18);let target=[v.x+s*(mode===2?16:4),v.y+(mode===2?2:1.25),v.z+c*(mode===2?16:4)],forward=cpuNorm(target.map((p,i)=>p-eye[i])),right=cpuNorm(cpuCross(forward,[0,1,0])),vertical=cpuCross(right,forward),f=h*.82,faces=[],layer=0,lamps=preferences.weather==='night'?nearbyLamps(v.x,v.z):[];let rgb=a=>`rgb(${a.map(x=>Math.max(0,Math.min(255,Math.round(x*255)))).join(',')})`;let skyGradient=ctx.createLinearGradient(0,0,0,h);skyGradient.addColorStop(0,rgb(weather.sky.map((x,i)=>x*(i===2?1.07:.76))));skyGradient.addColorStop(.70,rgb(weather.sky));skyGradient.addColorStop(1,rgb(weather.sky));ctx.fillStyle=skyGradient;ctx.fillRect(0,0,w,h);
 function toCamera(p){let q=p.map((n,i)=>n-eye[i]);return [cpuDot(q,right),cpuDot(q,vertical),cpuDot(q,forward)];}
-function collect(m,transform=identity,local=false,emissive=0){for(let i=0;i<m.p.length;i+=9){let first=transform(m.p.slice(i,i+3));if(!local&&Math.hypot(first[0]-eye[0],first[2]-eye[2])>Math.min(130,weather.fog[1]+15))continue;let poly=[toCamera(first),toCamera(transform(m.p.slice(i+3,i+6))),toCamera(transform(m.p.slice(i+6,i+9)))];let clipped=[];for(let j=0;j<3;j++){let a=poly[j],b=poly[(j+1)%3];if(a[2]>=.2)clipped.push(a);if((a[2]>=.2)!==(b[2]>=.2)){let t=(.2-a[2])/(b[2]-a[2]);clipped.push(a.map((n,k)=>n+(b[k]-n)*t));}}if(clipped.length<3)continue;let pts=clipped.map(p=>[w/2+f*p[0]/p[2],h/2-f*p[1]/p[2]]);if(pts.every(p=>p[0]<0)||pts.every(p=>p[0]>w)||pts.every(p=>p[1]<0)||pts.every(p=>p[1]>h))continue;let depth=clipped.reduce((a,b)=>a+b[2],0)/clipped.length,light=(.5+.5*Math.max(0,cpuDot(m.n.slice(i,i+3),[-.4,.85,.3])))*weather.light,fog=Math.max(0,Math.min(1,(depth-weather.fog[0])/(weather.fog[1]-weather.fog[0])));if(preferences.headlights&&depth<35)light+=.28*(1-depth/35);for(let l of lamps)light+=Math.max(0,1-Math.hypot(first[0]-l.x,first[1]-l.y,first[2]-l.z)/15)*.85;light+=emissive;faces.push({pts,depth,layer,grain:!local&&layer<2&&depth<45,color:rgb(m.c.slice(i,i+3).map((x,k)=>x*light*(1-fog)+weather.sky[k]*fog))});}}
-for(let group of world){for(let m of group)if(Math.hypot(m.x-eye[0],m.z-eye[2])<Math.min(135,weather.fog[1]+35))collect(m);layer++;}for(let l of lamps)collect(bulb,cpuTransform(l.x,l.y,l.z),true,1.8);for(let q of pilgrimStates(v.elapsed,preferences.quality,v.s).sort((a,b)=>Math.hypot(a.x-v.x,a.z-v.z)-Math.hypot(b.x-v.x,b.z-v.z)).slice(0,preferences.quality==='high'?22:preferences.quality==='low'?10:16))collect(people[q.i%12][q.frame],cpuTransform(q.x,q.y,q.z,q.heading),true);for(let q of wildlifeStates(v.elapsed,preferences.quality,v.s))collect(animals[q.kind][q.frame],cpuTransform(q.x,q.y,q.z,q.heading),true);for(let [q,sh] of [[v,shadow],[v.trailer,tshadow]])collect(sh,cpuTransform(q.x,q.y+.20,q.z,q.heading,-q.pitch),true);function vehicle(data,state,body,wheelSpin,braking=input.brake||input.handbrake,steer=v.steer){let base=cpuTransform(state.x,state.y+Math.min(1,Math.abs(v.speed)*.45)*roadBump(state.s??v.s)*1.5,state.z,state.heading,-state.pitch);collect(body,base,true);if(braking)collect(data===tractor?brakeLights:trailerBrake,base,true,1.7);for(let wh of data.wheels){let rotation=cpuTransform(0,0,0,wh.front?steer:0,wheelSpin(wh));collect(wh.mesh,p=>{let q=rotation(p);return base([q[0]+wh.x,q[1]+wh.y,q[2]+wh.z]);},true);}}vehicle(tractor,v,tractor.body,wh=>v.spin*.63/wh.r);vehicle(trailer,v.trailer,v.loaded===false?empty.body:trailer.body,()=>v.trailer.spin);let others=visibleVehicles(v).slice(0,5);for(let q of others){vehicle(tractor,q,tractor.body,wh=>q.spin*.63/wh.r,q.braking,q.steer);vehicle(trailer,q.trailer,empty.body,()=>q.trailer.spin,q.braking,0);if(q.loaded)collect(cargoMeshes[q.cargoType]||cargoMeshes.supplies,cpuTransform(q.trailer.x,q.trailer.y,q.trailer.z,q.trailer.heading,-q.trailer.pitch),true);}faces.sort((a,b)=>a.layer-b.layer||b.depth-a.depth);for(let face of faces){ctx.beginPath();face.pts.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.fillStyle=face.color;ctx.fill();if(face.layer<2){ctx.strokeStyle=face.color;ctx.lineWidth=.55;ctx.stroke();}if(face.grain&&grain){ctx.fillStyle=grain;ctx.fill();}}let project=p=>{let a=toCamera(p);if(a[2]<.2)return null;let x=w/2+f*a[0]/a[2],y=h/2-f*a[1]/a[2];if(x<0||x>w||y<0||y>h)return null;return [x*canvas.clientWidth/w,y*canvas.clientHeight/h];};renderVehicleLabels(canvas,project,eye,[...others,{...v,tractorName:convoy.localName,driver:""}]); };
+function collect(m,transform=identity,local=false,emissive=0){for(let i=0;i<m.p.length;i+=9){let first=transform(m.p.slice(i,i+3));if(!local&&(first[0]-eye[0])**2+(first[2]-eye[2])**2>Math.min(130,weather.fog[1]+15)**2)continue;let poly=[toCamera(first),toCamera(transform(m.p.slice(i+3,i+6))),toCamera(transform(m.p.slice(i+6,i+9)))];let clipped=[];for(let j=0;j<3;j++){let a=poly[j],b=poly[(j+1)%3];if(a[2]>=.2)clipped.push(a);if((a[2]>=.2)!==(b[2]>=.2)){let t=(.2-a[2])/(b[2]-a[2]);clipped.push(a.map((n,k)=>n+(b[k]-n)*t));}}if(clipped.length<3)continue;let pts=clipped.map(p=>[w/2+f*p[0]/p[2],h/2-f*p[1]/p[2]]);if(pts.every(p=>p[0]<0)||pts.every(p=>p[0]>w)||pts.every(p=>p[1]<0)||pts.every(p=>p[1]>h))continue;let depth=clipped.reduce((a,b)=>a+b[2],0)/clipped.length,light=(.5+.5*Math.max(0,cpuDot(m.n.slice(i,i+3),[-.4,.85,.3])))*weather.light,fog=Math.max(0,Math.min(1,(depth-weather.fog[0])/(weather.fog[1]-weather.fog[0])));if(preferences.headlights&&depth<35)light+=.28*(1-depth/35);for(let l of lamps)light+=Math.max(0,1-Math.hypot(first[0]-l.x,first[1]-l.y,first[2]-l.z)/15)*.85;light+=emissive;faces.push({pts,depth,layer,grain:!local&&layer<2&&depth<45,color:rgb(m.c.slice(i,i+3).map((x,k)=>x*light*(1-fog)+weather.sky[k]*fog))});}}
+for(let group of world){for(let m of group)if(Math.hypot(m.x-eye[0],m.z-eye[2])<Math.min(135,weather.fog[1]+35))collect(m);layer++;}for(let l of lamps)collect(bulb,cpuTransform(l.x,l.y,l.z),true,1.8);for(let q of pilgrimStates(v.elapsed,preferences.quality,v.s).sort((a,b)=>Math.hypot(a.x-v.x,a.z-v.z)-Math.hypot(b.x-v.x,b.z-v.z)).slice(0,preferences.quality==='high'?22:preferences.quality==='low'?10:16))collect(people[q.i%12][q.frame],cpuTransform(q.x,q.y,q.z,q.heading),true);for(let q of wildlifeStates(v.elapsed,preferences.quality,v.s))collect(animals[q.kind][q.frame],cpuTransform(q.x,q.y,q.z,q.heading),true);for(let [q,sh] of [[v,shadow],[v.trailer,tshadow]])collect(sh,cpuTransform(q.x,q.y+.20,q.z,q.heading,-q.pitch),true);function vehicle(data,state,body,wheelSpin,braking=input.brake||input.handbrake||autoBraking,steer=v.steer){let base=cpuTransform(state.x,state.y+Math.min(1,Math.abs(v.speed)*.45)*roadBump(state.s??v.s)*1.5,state.z,state.heading,-state.pitch);collect(body,base,true);if(braking)collect(data===tractor?brakeLights:trailerBrake,base,true,1.7);for(let wh of data.wheels){let rotation=cpuTransform(0,0,0,wh.front?steer:0,wheelSpin(wh));collect(wh.mesh,p=>{let q=rotation(p);return base([q[0]+wh.x,q[1]+wh.y,q[2]+wh.z]);},true);}}vehicle(tractor,v,tractor.body,wh=>v.spin*.63/wh.r);vehicle(trailer,v.trailer,v.loaded===false?empty.body:trailer.body,()=>v.trailer.spin);let others=visibleVehicles(v).slice(0,5);for(let q of others){vehicle(tractor,q,tractor.body,wh=>q.spin*.63/wh.r,q.braking,q.steer);vehicle(trailer,q.trailer,empty.body,()=>q.trailer.spin,q.braking,0);if(q.loaded)collect(cargoMeshes[q.cargoType]||cargoMeshes.supplies,cpuTransform(q.trailer.x,q.trailer.y,q.trailer.z,q.trailer.heading,-q.trailer.pitch),true);}faces.sort((a,b)=>a.layer-b.layer||b.depth-a.depth);for(let face of faces){ctx.beginPath();face.pts.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.fillStyle=face.color;ctx.fill();if(face.layer<2){ctx.strokeStyle=face.color;ctx.lineWidth=.55;ctx.stroke();}if(face.grain&&grain){ctx.fillStyle=grain;ctx.fill();}}let project=p=>{let a=toCamera(p);if(a[2]<.2)return null;let x=w/2+f*a[0]/a[2],y=h/2-f*a[1]/a[2];if(x<0||x>w||y<0||y>h)return null;return [x*canvas.clientWidth/w,y*canvas.clientHeight/h];};renderVehicleLabels(canvas,project,eye,[...others,{...v,tractorName:convoy.localName,driver:""}]); };
 }
 
 
@@ -366,8 +645,56 @@ let invite=new URLSearchParams(location.search).get('room');if(invite)$('#roomCo
 function roomUI(msg){$('#roomStatus').textContent=msg;$('#copyRoom').disabled=!convoy.room;$('#leaveRoom').disabled=!convoy.room;$('#tractorName').disabled=!!convoy.room;$('#driverName').disabled=!!convoy.room;$('#inviteLink').hidden=!convoy.room;$('#roomBadge').hidden=!convoy.room;if(convoy.room){$('#roomCode').value=convoy.room;let url=new URL(location.href);url.searchParams.set('room',convoy.room);$('#inviteLink').value=url.href;$('#roomBadge').textContent='ROOM '+convoy.room+' · '+(convoy.peers.length+1)+' driving';}}
 async function joinOrCreate(action){let driver=$('#driverName').value.trim();if(!driver){roomUI('Enter your driver name.');return;}$('#createRoom').disabled=$('#joinRoom').disabled=true;try{let data=await connectRoom(action,$('#roomCode').value,driver,$('#tractorName').value);try{localStorage.setItem('sabarimala.driver',driver);localStorage.setItem('sabarimala.tractor',convoy.localName);}catch{}roomUI('Connected · Room '+data.code);if(!graphicsFailed){start();}}catch(e){roomUI(e.message);}finally{$('#createRoom').disabled=$('#joinRoom').disabled=false;}}
 try{$('#showPA').checked=localStorage.getItem('sabarimala.showPA')!=='false';}catch{}$('#showPA').onchange=()=>{try{localStorage.setItem('sabarimala.showPA',String($('#showPA').checked));}catch{}ui();};$('#moreActions').onclick=()=>{let open=$('.actions').classList.toggle('expanded');$('#moreActions').setAttribute('aria-expanded',String(open));};$('#createRoom').onclick=()=>joinOrCreate('create');$('#joinRoom').onclick=()=>joinOrCreate('join');$('#leaveRoom').onclick=async()=>{await leaveRoom();roomUI('Left room · offline driving available.');};$('#copyRoom').onclick=async()=>{let el=$('#inviteLink');try{await navigator.clipboard.writeText(el.value);roomUI('Invite copied.');}catch{el.focus();el.select();roomUI('Copy the selected invite link manually.');}};
-setInterval(async()=>{if(!convoy.room)return;try{let result=await syncRoom(m,paused);if(result){$('#roomBadge').textContent='ROOM '+convoy.room+' · '+result.count+' connected · '+convoy.driver;}}catch(e){convoy.peers=[];$('#roomBadge').textContent='Room connection lost · retrying';if(/expired|disconnected/i.test(e.message)){await leaveRoom();roomUI(e.message);}}},250);
+setInterval(async()=>{if(!convoy.room)return;try{let result=await syncRoom(m,paused);if(result){$('#roomBadge').textContent='ROOM '+convoy.room+' · '+result.count+' connected · '+convoy.driver;}}catch(e){$('#roomBadge').textContent='Room connection lost · retrying';if(/expired|disconnected/i.test(e.message)){await leaveRoom();roomUI(e.message);}}},100);
 let software=false,graphicsFailed=false;function initRenderer(){try{draw=createRenderer($('#game'));$('#loading').textContent='Ready · WebGL';}catch(e){let old=$('#game'),replacement=old.cloneNode(false);old.replaceWith(replacement);try{draw=createSoftwareRenderer(replacement);software=true;$('#loading').textContent='Ready · Reduced-detail software graphics (WebGL unavailable)';}catch(err){graphicsFailed=true;$('#loading').textContent='Graphics unavailable: '+err.message;$('#start').disabled=true;$('#continue').disabled=true;return false;}}return true;}
 if(initRenderer()){ $('#game').addEventListener('webglcontextlost',e=>{e.preventDefault();graphicsFailed=true;menu(true);$('#loading').textContent='Graphics context lost. Reload to restore your saved journey.';$('#start').disabled=true;$('#continue').disabled=true;draw=()=>{};}); }
-showPage(invite?'online':'home');let last=performance.now(),acc=0,uiClock=1,renderClock=1;function frame(t){let dt=Math.min((t-last)/1000,.15);last=t;if(!paused){acc+=dt;while(acc>=1/60){let wasBrake=input.brake;let danger=m.phase==='drive'&&trafficHazard(m.drive,visibleVehicles(m.drive));if(danger)input.brake=true;tickMission(m,1/60);input.brake=wasBrake;acc-=1/60;}saveClock+=dt;if(saveClock>5){save();saveClock=0;}}else acc=0;renderClock+=dt;uiClock+=dt;if(draw&&renderClock>=(software?1/20:0)){draw(missionVisual(m),mode);renderClock=0;}updatePA(m.drive,!paused,dt);updateAudio({...m.drive,engineRunning:m.fuel>0},!paused,Math.min(dt,.05),input.gas,input.brake||input.handbrake);if(uiClock>.09){ui();uiClock=0;}requestAnimationFrame(frame);}requestAnimationFrame(frame);
+showPage(invite?'online':'home');
+let last=performance.now(),acc=0,uiClock=1,renderClock=1,voiceClock=0;
+let autoBraking=false;
+function frame(t){
+  const dt=Math.max(0,Math.min((t-last)/1000,.1));
+  last=t;
+  if(!document.hidden){
+    updateSceneTraffic(m.drive);
+    if(!paused){
+      acc+=dt;
+      while(acc>=1/60){
+        if(!convoy.room)advanceOfflineTraffic(m.drive,1/60);
+        const wasBrake=input.brake;
+        autoBraking=m.phase==='drive'&&trafficHazard(m.drive,visibleVehicles(m.drive));
+        input.brake=wasBrake||autoBraking;
+        tickMission(m,1/60);
+        input.brake=wasBrake;
+        acc-=1/60;
+      }
+      saveClock+=dt;
+      if(saveClock>5){save();saveClock=0;}
+    } else {acc=0;autoBraking=false;}
+    renderClock+=dt;
+    uiClock+=dt;
+    voiceClock+=dt;
+    const fps=software?20:mobileGraphics&&preferences.quality==='low'?30:60;
+    const renderInterval=1/fps;
+    if(draw&&renderClock+.001>=renderInterval){
+      draw(missionVisual(m),mode);
+      renderClock=Math.max(0,renderClock-renderInterval)%renderInterval;
+    }
+    if(voiceClock>=.05){voiceUpdate(m.drive);voiceClock=0;}
+    updatePA(m.drive,!paused,dt);
+    updateAudio({...m.drive,engineRunning:m.fuel>0},!paused,Math.min(dt,.05),input.gas,
+      input.brake||input.handbrake||autoBraking);
+    if(uiClock>.09){ui();uiClock=0;}
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+const voicePanel=$('#voicePanel'),voiceDetails=$('#voiceDetails');
+$('#voiceMic').onclick=async()=>{try{await voiceMic();$('#voiceStatus').textContent=voice.enabled?'Microphone enabled':'Microphone off';}catch(e){$('#voiceStatus').textContent=e.message;voiceDetails.hidden=false;}voiceRefresh();};
+$('#voiceSpeaker').onclick=()=>{voice.speaker=!voice.speaker;voiceApply();for(const p of voice.peers.values())p.audio.play().catch(()=>{});voiceRefresh();};
+$('#voiceMore').onclick=()=>{voiceDetails.hidden=!voiceDetails.hidden;};
+$('#voiceMode').onchange=e=>{voice.mode=e.target.value;};$('#voicePTT').onchange=e=>{voice.ptt=e.target.checked;voice.held=false;voiceApply();};$('#voiceVolume').oninput=e=>{voice.volume=Number(e.target.value);};
+function voiceHold(on){voice.held=on;voiceApply();}const talk=$('#voiceTalk');talk.onpointerdown=e=>{e.preventDefault();talk.setPointerCapture(e.pointerId);voiceHold(true);};talk.onpointerup=talk.onpointercancel=talk.onlostpointercapture=()=>voiceHold(false);window.addEventListener('keydown',e=>{if(e.code==='KeyV'&&!['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))voiceHold(true);});window.addEventListener('keyup',e=>{if(e.code==='KeyV')voiceHold(false);});window.addEventListener('blur',()=>voiceHold(false));document.addEventListener('visibilitychange',()=>{voiceHold(false);voiceApply();});window.addEventListener('pagehide',voiceClose);
+function voiceRefresh(){voicePanel.hidden=!convoy.room||paused;$('#voiceMic').textContent=voice.enabled?'Mic ON':'Mic OFF';$('#voiceSpeaker').textContent=voice.speaker?'Sound ON':'Sound OFF';$('#voiceMic').setAttribute('aria-pressed',String(voice.enabled));$('#voiceTalk').hidden=!voice.ptt;const list=$('#voicePlayers');const key=convoy.peers.map(q=>q.id+q.driver+Boolean(voice.peers.get(q.id)?.speaking)).join('|');if(list.dataset.key!==key){list.dataset.key=key;list.replaceChildren();for(const q of convoy.peers){const label=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.checked=voice.muted.has(q.id);check.onchange=()=>{if(check.checked)voice.muted.add(q.id);else voice.muted.delete(q.id);voiceApply();};label.append(check,document.createTextNode(' Mute '+q.driver+(voice.peers.get(q.id)?.speaking?' · Speaking':'')));list.append(label);}}}
+setInterval(()=>{void voicePoll();void voiceLevels();voiceRefresh();},350);
 </script></body></html>
