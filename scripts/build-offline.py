@@ -1,11 +1,20 @@
 from pathlib import Path
 import re
-base=Path(__file__).resolve().parents[1]
-parts=[]
-for name in ['polish','engineSample','audio','world','paClips','defaultMusic','publicAddress','drive','mission','traffic','multiplayer','webgl','software','offline']:
- s=(base/'src/game'/f'{name}.js').read_text()
- s=re.sub(r'import[^;]+;', '',s)
- s=re.sub(r'\bexport\s+', '',s)
- parts.append(s)
-html=(base/'scripts/offline-template.html').read_text().replace('/*STYLE*/',(base/'src/style.css').read_text()).replace('/*SCRIPT*/','\n'.join(parts))
-(base/'play-offline.html').write_text(html)
+
+root = Path(__file__).resolve().parents[1]
+release = root / 'release/index.html'
+html = release.read_text(encoding='utf-8')
+
+for module in ('world', 'traffic', 'snapshots', 'voice-session', 'relay-client', 'cameras', 'exhaust'):
+    source = (root / 'src/game' / f'{module}.js').read_text(encoding='utf-8-sig')
+    source = re.sub(r'^(?:import .*|export \{.*\};)\n?', '', source, flags=re.M).rstrip()
+    marker = module.upper()
+    begin, end = f'// BEGIN GENERATED {marker}', f'// END GENERATED {marker}'
+    html, count = re.subn(f'{begin}.*?{end}', lambda _: f'{begin}\n{source}\n{end}', html, flags=re.S)
+    if count != 1:
+        raise RuntimeError(f'Expected one insertion point for {module}')
+
+release.write_text(html, encoding='utf-8', newline='\n')
+offline = re.sub(r'<link rel="(?:manifest|icon)"[^>]*>', '', html)
+offline = re.sub(r'<script>\(\(\)=>\{let pending;.*?</script>', '', offline, flags=re.S)
+(root / 'play-offline.html').write_text(offline, encoding='utf-8', newline='\n')
