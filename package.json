@@ -1,34 +1,13 @@
 {
   "name": "sabarimala-tractor-simulator",
-  "version": "1.8.0",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
+  "engines": { "node": ">=20" },
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host 0.0.0.0",
-    "test": "node --test scripts/*.test.js",
-    "static": "python scripts/build-release.py",
-    "start": "node server.mjs"
-  },
-  "dependencies": {
-    "@react-three/drei": "^10.7.0",
-    "@react-three/fiber": "^9.3.0",
-    "@react-three/rapier": "^2.1.0",
-    "@tailwindcss/vite": "^4.1.0",
-    "lucide-react": "^0.468.0",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "tailwindcss": "^4.1.0",
-    "three": "^0.179.1",
-    "zustand": "^5.0.0"
-  },
-  "devDependencies": {
-    "@types/react": "^19.1.0",
-    "@types/react-dom": "^19.1.0",
-    "@types/three": "^0.179.0",
-    "@vitejs/plugin-react": "^5.0.0",
-    "typescript": "^5.8.3",
-    "vite": "^7.0.0"
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "build": "python scripts/build-offline.py",
+    "test": "node --test scripts/*.test.js"
   }
 }
