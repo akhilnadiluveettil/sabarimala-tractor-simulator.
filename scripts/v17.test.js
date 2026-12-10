@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {input,clearInput,toggleHandbrake,newDrive,step} from '../src/game/drive.js';
+import {DEFAULT_MUSIC,DEFAULT_MUSIC_NAME} from '../src/game/defaultMusic.js';
+import {resumeMusic,paState,updatePA} from '../src/game/publicAddress.js';
+import {sample,makeContactShadow,mesh,roadsideDetail} from '../src/game/world.js';
+test('parking brake remains engaged after control release and pause; second click releases',()=>{clearInput();assert.equal(toggleHandbrake(),true);input.gas=true;clearInput(true);assert.equal(input.handbrake,true);assert.equal(input.gas,false);let d=newDrive(110);input.gas=true;for(let i=0;i<60;i++)step(d,.02);assert.equal(d.speed,0);assert.equal(toggleHandbrake(),false);clearInput();});
+test('default embedded music plays without selecting a file',()=>{let tracks=[];globalThis.Audio=class{constructor(){this.paused=true;tracks.push(this);}play(){this.paused=false;return Promise.resolve();}pause(){this.paused=true;}};try{assert.equal(paState.musicName,DEFAULT_MUSIC_NAME);assert.ok(DEFAULT_MUSIC.length>1000000);resumeMusic();assert.equal(tracks[0].src,DEFAULT_MUSIC);assert.equal(tracks[0].paused,false);assert.equal(tracks[0].loop,true);updatePA({...sample(6),s:6,elapsed:0},false,.1);assert.equal(tracks[0].paused,true);}finally{delete globalThis.Audio;}});
+test('new detail and contact shadow meshes contain finite triangles',()=>{const m=mesh();roadsideDetail(m,20);for(const a of [m,makeContactShadow(),makeContactShadow(true)]){assert.ok(a.p.length>0);assert.equal(a.p.length%9,0);assert.ok(a.p.every(Number.isFinite));assert.equal(a.p.length,a.n.length);assert.equal(a.p.length,a.c.length);}});

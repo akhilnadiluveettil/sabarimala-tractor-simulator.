@@ -1,0 +1,8 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {PA_TEXT,PA_CLIPS} from '../src/game/paClips.js';
+import {PA_SPEAKERS,total,sample,nearest,nearbySpeaker} from '../src/game/world.js';
+import {announcementIndex,paState,chooseMusic,toggleMusic,updatePA,resetPA} from '../src/game/publicAddress.js';
+test('six Malayalam clips embedded as offline MP3',()=>{assert.equal(PA_TEXT.length,6);assert.equal(PA_CLIPS.length,6);for(const clip of PA_CLIPS)assert.ok(clip.startsWith('data:audio/mpeg;base64,')&&clip.length>1000);});
+test('speakers stay outside driving corridor and cover route',()=>{assert.ok(PA_SPEAKERS.length>10);for(const p of PA_SPEAKERS)assert.ok(nearest(p.x,p.z).d>5);assert.ok(nearbySpeaker(6).s<50);});
+test('directions and simulated schedule selection',()=>{assert.equal(announcementIndex(6,sample(6).heading,0),0);assert.equal(announcementIndex(total-12,sample(total-12).heading,0),4);assert.equal(announcementIndex(250,sample(250).heading+Math.PI,0),5);assert.equal(announcementIndex(250,sample(250).heading,3),3);});
+test('local music pauses and ducks during public announcements',()=>{let media=[];globalThis.Audio=class{constructor(){this.paused=true;media.push(this);}play(){this.paused=false;return Promise.resolve();}pause(){this.paused=true;}};try{assert.equal(chooseMusic(new Blob(['audio'],{type:'audio/wav'})),true);resetPA();updatePA({...sample(6),s:6,elapsed:0},true,.1);assert.equal(media.length,2);assert.equal(media[1].paused,false);assert.ok(media[0].volume<paState.musicVolume);assert.equal(toggleMusic(),false);assert.equal(media[0].paused,true);updatePA({...sample(6),s:6,elapsed:1},false,.1);assert.equal(media[1].paused,true);}finally{delete globalThis.Audio;}});
